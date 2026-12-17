@@ -1,6 +1,5 @@
 {
  "vistas": {
-  "ct:8C45D4C063C7845861373E686DCF3405": 1794905484,
   "ct:B8062CDC59579BFB61373E686DCF3405": 1794939181,
   "ct:876B8ECAB979F71C61373E686DCF3405": 1794963572,
   "ct:CE11D1CD6197671761373E686DCF3405": 1794963572,
@@ -805,7 +804,7 @@
  },
  "pausado": true,
  "ultima_busqueda": 1795549452,
- "ultimo_resumen": "2026-12-16",
+ "ultimo_resumen": "2026-12-17",
  "acum": {
   "nuevas": 0,
   "enviadas": 0,
