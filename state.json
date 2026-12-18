@@ -1,21 +1,5 @@
 {
  "vistas": {
-  "gob:servicio-al-cliente-exactian-exactian-remote": 1795022924,
-  "ct:707B302CABB86ED461373E686DCF3405": 1795022924,
-  "ct:FE8766435ECCE0BA61373E686DCF3405": 1795022924,
-  "ct:2AC0B9B5A1429CFA61373E686DCF3405": 1795022924,
-  "ct:5BFC392AE4B8E30F61373E686DCF3405": 1795022924,
-  "ct:14BF4C6D8D1A7F5661373E686DCF3405": 1795022924,
-  "ct:2A88DFEE1AECB2D661373E686DCF3405": 1795022924,
-  "ct:D74D6FC8BE2DFF7461373E686DCF3405": 1795022924,
-  "ct:8BFED05E87CCB8D661373E686DCF3405": 1795022924,
-  "ct:F0DEAB3478082F0E61373E686DCF3405": 1795022924,
-  "ct:C994CBD230E2807261373E686DCF3405": 1795022924,
-  "ct:187FDC54BEE6B49561373E686DCF3405": 1795022924,
-  "ct:CD84474EED9FCC9461373E686DCF3405": 1795022924,
-  "ct:11C43F3C738BA53D61373E686DCF3405": 1795022924,
-  "ct:44CDF7CA743EB74661373E686DCF3405": 1795022924,
-  "ct:B4034AB8A70D9E5C61373E686DCF3405": 1795022924,
   "ct:23C833DBA07B3E2B61373E686DCF3405": 1795044721,
   "ct:A98DBC433F82D62861373E686DCF3405": 1795044721,
   "ct:5C6AD2D8731C0D4A61373E686DCF3405": 1795044721,
@@ -111,7 +95,12 @@
   "ct:34DEEF9FA9802D5861373E686DCF3405": 1797607362,
   "ct:A5784B9F67F2A51E61373E686DCF3405": 1797607362,
   "ct:876EAA4E991AF32E61373E686DCF3405": 1797607362,
-  "ct:5879A6D06C34EE8C61373E686DCF3405": 1797607362
+  "ct:5879A6D06C34EE8C61373E686DCF3405": 1797607362,
+  "ct:D24B6C25399AAF9861373E686DCF3405": 1797623866,
+  "ct:D0F372252F82BC5C61373E686DCF3405": 1797623866,
+  "ct:A51F57B66573A95361373E686DCF3405": 1797623866,
+  "ct:9ACBA78A345A833361373E686DCF3405": 1797623866,
+  "ct:4EAD1578FD3137DA61373E686DCF3405": 1797623866
  },
  "pendientes": {
   "67c47d23d799": {
@@ -868,6 +857,11 @@
    "titulo": "Practicante transformación digital y proyectos",
    "empresa": "Practicante transformación digital y proyectos",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-transformacion-digital-y-proyectos-ing-de-sistemas-y-carreras-afines-en-cali-5879A6D06C34EE8C61373E686DCF3405"
+  },
+  "7d2e83606a6a": {
+   "titulo": "Auxiliar administrativo/a",
+   "empresa": "Auxiliar administrativo/a",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativoa-en-bogota-dc-9ACBA78A345A833361373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -877,23 +871,35 @@
   "getonboard": 1793947559
  },
  "pausado": false,
- "ultima_busqueda": 1797607362,
+ "ultima_busqueda": 1797623866,
  "ultimo_resumen": "2026-12-18",
  "acum": {
-  "nuevas": 5,
-  "enviadas": 4,
+  "nuevas": 10,
+  "enviadas": 5,
   "casi": [
    {
     "titulo": "analista de tesorería Bogota",
     "empresa": "analista de tesorería Bogota",
     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-tesoreria-bogota-con-experiencia-reciente-en-bogota-dc-34DEEF9FA9802D5861373E686DCF3405",
     "puntaje": 2
+   },
+   {
+    "titulo": "Analista Administrativo de Servicios Compartidos , Ingles B1 (Sector Farmacéutico)",
+    "empresa": "Analista Administrativo de Servicios Compartidos , Ingles B1 (Sector Farmacéutico)",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-administrativo-de-servicios-compartidos-ingles-b1-sector-farmaceutico-en-bogota-dc-D24B6C25399AAF9861373E686DCF3405",
+    "puntaje": 2
+   },
+   {
+    "titulo": "Tecnico Soporte y Mesa de Ayuda",
+    "empresa": "Tecnico Soporte y Mesa de Ayuda",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-soporte-y-mesa-de-ayuda-en-bogota-dc-D0F372252F82BC5C61373E686DCF3405",
+    "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1797607338,
-  "computrabajo": 1797607361,
+  "getonboard": 1797623843,
+  "computrabajo": 1797623865,
   "remotive": 1797607361
  }
 }
