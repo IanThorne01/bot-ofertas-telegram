@@ -106,7 +106,12 @@
   "ct:5B91B83B9A5B690561373E686DCF3405": 1797583144,
   "ct:7905CEC56D7D697C61373E686DCF3405": 1797583144,
   "ct:A7CF5D486A8B1D2861373E686DCF3405": 1797583144,
-  "ct:7BDD0F592EE7EE9A61373E686DCF3405": 1797583144
+  "ct:7BDD0F592EE7EE9A61373E686DCF3405": 1797583144,
+  "ct:7DD0EF3763A7516F61373E686DCF3405": 1797607362,
+  "ct:34DEEF9FA9802D5861373E686DCF3405": 1797607362,
+  "ct:A5784B9F67F2A51E61373E686DCF3405": 1797607362,
+  "ct:876EAA4E991AF32E61373E686DCF3405": 1797607362,
+  "ct:5879A6D06C34EE8C61373E686DCF3405": 1797607362
  },
  "pendientes": {
   "67c47d23d799": {
@@ -843,6 +848,26 @@
    "titulo": "Practicante de Sistemas (Central Pedidos)",
    "empresa": "Practicante de Sistemas (Central Pedidos)",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-sistemas-central-pedidos-bogota-en-bogota-dc-7BDD0F592EE7EE9A61373E686DCF3405"
+  },
+  "029e4fa9f6f8": {
+   "titulo": "Analista de Ciencia de Datos (Mercadeo)",
+   "empresa": "Analista de Ciencia de Datos (Mercadeo)",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-ciencia-de-datos-mercadeo-bogota-en-bogota-dc-7DD0EF3763A7516F61373E686DCF3405"
+  },
+  "f8ed458004c7": {
+   "titulo": "Asesor de soporte tecnico teletrabajo // áreas de sistemas, soporte o afines.",
+   "empresa": "Asesor de soporte tecnico teletrabajo // áreas de sistemas, soporte o afines.",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-de-soporte-tecnico-teletrabajo-areas-de-sistemas-soporte-o-afines-en-medellin-A5784B9F67F2A51E61373E686DCF3405"
+  },
+  "8ad3fe2483fc": {
+   "titulo": "auxiliar administrativo contable",
+   "empresa": "auxiliar administrativo contable",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativo-contable-turno-diurno-en-bogota-dc-876EAA4E991AF32E61373E686DCF3405"
+  },
+  "7b9b9b58dde9": {
+   "titulo": "Practicante transformación digital y proyectos",
+   "empresa": "Practicante transformación digital y proyectos",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-transformacion-digital-y-proyectos-ing-de-sistemas-y-carreras-afines-en-cali-5879A6D06C34EE8C61373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -852,35 +877,23 @@
   "getonboard": 1793947559
  },
  "pausado": false,
- "ultima_busqueda": 1797583144,
- "ultimo_resumen": "2026-12-17",
+ "ultima_busqueda": 1797607362,
+ "ultimo_resumen": "2026-12-18",
  "acum": {
-  "nuevas": 15,
-  "enviadas": 10,
+  "nuevas": 5,
+  "enviadas": 4,
   "casi": [
    {
-    "titulo": "Tecnico de Desarrollo",
-    "empresa": "Tecnico de Desarrollo",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-desarrollo-en-bogota-dc-F2C7FF11F166C11D61373E686DCF3405",
-    "puntaje": 2
-   },
-   {
-    "titulo": "Analista Contable Latam R2R",
-    "empresa": "Analista Contable Latam R2R",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-contable-latam-r2r-record-to-report-en-bogota-en-bogota-dc-7749BF9110D7B8F861373E686DCF3405",
-    "puntaje": 2
-   },
-   {
-    "titulo": "Analista planeación de la demanda Sector textil",
-    "empresa": "Analista planeación de la demanda Sector textil",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-planeacion-de-la-demanda-sector-textil-en-medellin-9B479C9D196FEBB961373E686DCF3405",
+    "titulo": "analista de tesorería Bogota",
+    "empresa": "analista de tesorería Bogota",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-tesoreria-bogota-con-experiencia-reciente-en-bogota-dc-34DEEF9FA9802D5861373E686DCF3405",
     "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1797583113,
-  "computrabajo": 1797583138,
-  "remotive": 1797583138
+  "getonboard": 1797607338,
+  "computrabajo": 1797607361,
+  "remotive": 1797607361
  }
 }
