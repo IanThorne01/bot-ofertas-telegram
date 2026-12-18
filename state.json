@@ -100,7 +100,13 @@
   "ct:D0F372252F82BC5C61373E686DCF3405": 1797623866,
   "ct:A51F57B66573A95361373E686DCF3405": 1797623866,
   "ct:9ACBA78A345A833361373E686DCF3405": 1797623866,
-  "ct:4EAD1578FD3137DA61373E686DCF3405": 1797623866
+  "ct:4EAD1578FD3137DA61373E686DCF3405": 1797623866,
+  "ct:1D44B6D2DC1B943F61373E686DCF3405": 1797636496,
+  "ct:133781A596D24A7C61373E686DCF3405": 1797636496,
+  "ct:583C24B0E2DD11FE61373E686DCF3405": 1797636496,
+  "ct:21A32DA16CC8397461373E686DCF3405": 1797636496,
+  "ct:DB450DC0A77E3BAD61373E686DCF3405": 1797636496,
+  "ct:2BC37470E8FD4E7A61373E686DCF3405": 1797636496
  },
  "pendientes": {
   "67c47d23d799": {
@@ -862,6 +868,16 @@
    "titulo": "Auxiliar administrativo/a",
    "empresa": "Auxiliar administrativo/a",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativoa-en-bogota-dc-9ACBA78A345A833361373E686DCF3405"
+  },
+  "724817fff1bf": {
+   "titulo": "Analista de Proyectos Sociales y Análisis de Datos",
+   "empresa": "Analista de Proyectos Sociales y Análisis de Datos",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-proyectos-sociales-y-analisis-de-datos-en-manizales-133781A596D24A7C61373E686DCF3405"
+  },
+  "e855a3de1532": {
+   "titulo": "Analista Junior Cuentas por Pagar",
+   "empresa": "Analista Junior Cuentas por Pagar",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-junior-cuentas-por-pagar-en-bogota-dc-2BC37470E8FD4E7A61373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -871,11 +887,11 @@
   "getonboard": 1793947559
  },
  "pausado": false,
- "ultima_busqueda": 1797623866,
+ "ultima_busqueda": 1797636496,
  "ultimo_resumen": "2026-12-18",
  "acum": {
-  "nuevas": 10,
-  "enviadas": 5,
+  "nuevas": 16,
+  "enviadas": 8,
   "casi": [
    {
     "titulo": "analista de tesorería Bogota",
@@ -898,8 +914,8 @@
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1797623843,
-  "computrabajo": 1797623865,
-  "remotive": 1797607361
+  "getonboard": 1797636472,
+  "computrabajo": 1797636495,
+  "remotive": 1797636495
  }
 }
