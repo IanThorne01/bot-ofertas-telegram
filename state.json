@@ -1,11 +1,5 @@
 {
  "vistas": {
-  "ct:DECAF24BF16D03E261373E686DCF3405": 1795096578,
-  "ct:D4BF7AAB375F1AF061373E686DCF3405": 1795096578,
-  "ct:5FD3C705FFD6569A61373E686DCF3405": 1795096578,
-  "ct:556EC62722FE1C4E61373E686DCF3405": 1795096578,
-  "ct:CEAC811C26652FBD61373E686DCF3405": 1795096578,
-  "ct:E0BBD43A68B8AF9B61373E686DCF3405": 1795096578,
   "ct:B5772A3278FB7E9661373E686DCF3405": 1795125591,
   "ct:13B328CAC1687C8161373E686DCF3405": 1795125591,
   "ct:D6580514AB9C76C461373E686DCF3405": 1795125591,
@@ -102,7 +96,19 @@
   "ct:0019DFF0DFA4D84561373E686DCF3405": 1797647460,
   "ct:03AC64FF9F720D4E61373E686DCF3405": 1797647460,
   "ct:81E76C4FD67CD2B161373E686DCF3405": 1797647460,
-  "ct:97952ECAC4E4689161373E686DCF3405": 1797647460
+  "ct:97952ECAC4E4689161373E686DCF3405": 1797647460,
+  "ct:7CCFF0C517053E2861373E686DCF3405": 1797691295,
+  "ct:96F44AF49D3496B161373E686DCF3405": 1797691295,
+  "ct:C182A90FF91CDB2161373E686DCF3405": 1797691295,
+  "ct:210A3F173E68CF3161373E686DCF3405": 1797691295,
+  "ct:9FBB123F7B48A8B961373E686DCF3405": 1797691295,
+  "ct:6FDA247C0DD5990061373E686DCF3405": 1797691295,
+  "ct:37883D0630EEE84861373E686DCF3405": 1797691295,
+  "ct:BDA3AD862F007BF261373E686DCF3405": 1797691295,
+  "ct:2ADF10042BB6C26161373E686DCF3405": 1797691295,
+  "ct:C7E693918F3865DB61373E686DCF3405": 1797691295,
+  "ct:ACD6D6198F420AEF61373E686DCF3405": 1797691295,
+  "ct:A47E87FABE26B6DB61373E686DCF3405": 1797691295
  },
  "pendientes": {
   "67c47d23d799": {
@@ -879,6 +885,36 @@
    "titulo": "Analista de Datos de Estudios Clínicos",
    "empresa": "Analista de Datos de Estudios Clínicos",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-de-estudios-clinicos-con-ingles-avanzado-en-bogota-dc-0019DFF0DFA4D84561373E686DCF3405"
+  },
+  "be37bb3cfe20": {
+   "titulo": "Auxiliar de Nómina",
+   "empresa": "Auxiliar de Nómina",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-nomina-oxohotel-bogota-en-bogota-dc-7CCFF0C517053E2861373E686DCF3405"
+  },
+  "cffad968d1d1": {
+   "titulo": "Auxiliar de contratación y nómina, para importante compañía de servicios temporales",
+   "empresa": "Auxiliar de contratación y nómina, para importante compañía de servicios temporales",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-contratacion-y-nomina-para-importante-compania-de-servicios-temporales-en-bogota-en-bogota-dc-96F44AF49D3496B161373E686DCF3405"
+  },
+  "682357e8b69d": {
+   "titulo": "Analista de Datos Contables y Desarrollador",
+   "empresa": "Analista de Datos Contables y Desarrollador",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-contables-y-desarrollador-en-bogota-dc-9FBB123F7B48A8B961373E686DCF3405"
+  },
+  "cff405c462e5": {
+   "titulo": "Auxiliar administrativo/a de Operaciones",
+   "empresa": "Auxiliar administrativo/a de Operaciones",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativoa-de-operaciones-teletrabajo-en-cali-C7E693918F3865DB61373E686DCF3405"
+  },
+  "a088ccf08e98": {
+   "titulo": "Auxiliar administrativo medio tiempo",
+   "empresa": "Auxiliar administrativo medio tiempo",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativo-medio-tiempo-proceso-de-inclusion-pcd-en-bogota-dc-ACD6D6198F420AEF61373E686DCF3405"
+  },
+  "d9f0e3ea426b": {
+   "titulo": "Practicante Técnico en sistemas",
+   "empresa": "Practicante Técnico en sistemas",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-tecnico-en-sistemas-en-bogota-dc-A47E87FABE26B6DB61373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -888,35 +924,35 @@
   "getonboard": 1797647437
  },
  "pausado": false,
- "ultima_busqueda": 1797669508,
- "ultimo_resumen": "2026-12-18",
+ "ultima_busqueda": 1797691295,
+ "ultimo_resumen": "2026-12-19",
  "acum": {
-  "nuevas": 20,
+  "nuevas": 12,
   "enviadas": 9,
   "casi": [
    {
-    "titulo": "analista de tesorería Bogota",
-    "empresa": "analista de tesorería Bogota",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-tesoreria-bogota-con-experiencia-reciente-en-bogota-dc-34DEEF9FA9802D5861373E686DCF3405",
+    "titulo": "Ingeniero",
+    "empresa": "Ingeniero",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-soporte-tecnico-laboratorio-clinico-cali-en-cali-37883D0630EEE84861373E686DCF3405",
     "puntaje": 2
    },
    {
-    "titulo": "Analista Administrativo de Servicios Compartidos , Ingles B1 (Sector Farmacéutico)",
-    "empresa": "Analista Administrativo de Servicios Compartidos , Ingles B1 (Sector Farmacéutico)",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-administrativo-de-servicios-compartidos-ingles-b1-sector-farmaceutico-en-bogota-dc-D24B6C25399AAF9861373E686DCF3405",
+    "titulo": "Tecnólogo de Soporte en Redes y Telecomunicaciones",
+    "empresa": "Tecnólogo de Soporte en Redes y Telecomunicaciones",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnologo-de-soporte-en-redes-y-telecomunicaciones-en-medellin-BDA3AD862F007BF261373E686DCF3405",
     "puntaje": 2
    },
    {
-    "titulo": "Tecnico Soporte y Mesa de Ayuda",
-    "empresa": "Tecnico Soporte y Mesa de Ayuda",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-soporte-y-mesa-de-ayuda-en-bogota-dc-D0F372252F82BC5C61373E686DCF3405",
+    "titulo": "Tecnólogo de Soporte en Redes y Telecomunicaciones",
+    "empresa": "Tecnólogo de Soporte en Redes y Telecomunicaciones",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnologo-de-soporte-en-redes-y-telecomunicaciones-en-medellin-2ADF10042BB6C26161373E686DCF3405",
     "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1797669484,
-  "computrabajo": 1797669508,
-  "remotive": 1797669508
+  "getonboard": 1797691264,
+  "computrabajo": 1797691289,
+  "remotive": 1797691289
  }
 }
