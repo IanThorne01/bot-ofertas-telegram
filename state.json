@@ -1,12 +1,5 @@
 {
  "vistas": {
-  "ct:23C833DBA07B3E2B61373E686DCF3405": 1795044721,
-  "ct:A98DBC433F82D62861373E686DCF3405": 1795044721,
-  "ct:5C6AD2D8731C0D4A61373E686DCF3405": 1795044721,
-  "ct:AE1390B78F5A6B0761373E686DCF3405": 1795044721,
-  "ct:28F74A431B47583961373E686DCF3405": 1795044721,
-  "ct:A08BE38F2BBFFFDE61373E686DCF3405": 1795044721,
-  "ct:11004298204B0DBF61373E686DCF3405": 1795044721,
   "ct:985D18413D92E6F361373E686DCF3405": 1795062696,
   "ct:DECAF24BF16D03E261373E686DCF3405": 1795096578,
   "ct:D4BF7AAB375F1AF061373E686DCF3405": 1795096578,
@@ -106,7 +99,11 @@
   "ct:583C24B0E2DD11FE61373E686DCF3405": 1797636496,
   "ct:21A32DA16CC8397461373E686DCF3405": 1797636496,
   "ct:DB450DC0A77E3BAD61373E686DCF3405": 1797636496,
-  "ct:2BC37470E8FD4E7A61373E686DCF3405": 1797636496
+  "ct:2BC37470E8FD4E7A61373E686DCF3405": 1797636496,
+  "ct:0019DFF0DFA4D84561373E686DCF3405": 1797647460,
+  "ct:03AC64FF9F720D4E61373E686DCF3405": 1797647460,
+  "ct:81E76C4FD67CD2B161373E686DCF3405": 1797647460,
+  "ct:97952ECAC4E4689161373E686DCF3405": 1797647460
  },
  "pendientes": {
   "67c47d23d799": {
@@ -878,20 +875,25 @@
    "titulo": "Analista Junior Cuentas por Pagar",
    "empresa": "Analista Junior Cuentas por Pagar",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-junior-cuentas-por-pagar-en-bogota-dc-2BC37470E8FD4E7A61373E686DCF3405"
+  },
+  "124fdb4fe949": {
+   "titulo": "Analista de Datos de Estudios Clínicos",
+   "empresa": "Analista de Datos de Estudios Clínicos",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-de-estudios-clinicos-con-ingles-avanzado-en-bogota-dc-0019DFF0DFA4D84561373E686DCF3405"
   }
  },
  "guardadas": {},
  "offset": 675255175,
  "avisos": {
   "linkedin": 1792801353,
-  "getonboard": 1793947559
+  "getonboard": 1797647437
  },
  "pausado": false,
- "ultima_busqueda": 1797636496,
+ "ultima_busqueda": 1797647460,
  "ultimo_resumen": "2026-12-18",
  "acum": {
-  "nuevas": 16,
-  "enviadas": 8,
+  "nuevas": 20,
+  "enviadas": 9,
   "casi": [
    {
     "titulo": "analista de tesorería Bogota",
@@ -915,7 +917,7 @@
  },
  "ultima_fuente": {
   "getonboard": 1797636472,
-  "computrabajo": 1797636495,
+  "computrabajo": 1797647459,
   "remotive": 1797636495
  }
 }
