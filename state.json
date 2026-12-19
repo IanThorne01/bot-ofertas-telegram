@@ -1,6 +1,5 @@
 {
  "vistas": {
-  "ct:985D18413D92E6F361373E686DCF3405": 1795062696,
   "ct:DECAF24BF16D03E261373E686DCF3405": 1795096578,
   "ct:D4BF7AAB375F1AF061373E686DCF3405": 1795096578,
   "ct:5FD3C705FFD6569A61373E686DCF3405": 1795096578,
@@ -889,7 +888,7 @@
   "getonboard": 1797647437
  },
  "pausado": false,
- "ultima_busqueda": 1797647460,
+ "ultima_busqueda": 1797669508,
  "ultimo_resumen": "2026-12-18",
  "acum": {
   "nuevas": 20,
@@ -916,8 +915,8 @@
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1797636472,
-  "computrabajo": 1797647459,
-  "remotive": 1797636495
+  "getonboard": 1797669484,
+  "computrabajo": 1797669508,
+  "remotive": 1797669508
  }
 }
