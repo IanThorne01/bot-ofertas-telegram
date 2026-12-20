@@ -1,10 +1,5 @@
 {
  "vistas": {
-  "ct:F96CA26852ABF25A61373E686DCF3405": 1795173447,
-  "ct:E546F980F911741A61373E686DCF3405": 1795173447,
-  "ct:CAA2D0B299750E9761373E686DCF3405": 1795173447,
-  "ct:E91630C1A6B020D461373E686DCF3405": 1795173447,
-  "ct:798916614507FD3161373E686DCF3405": 1795173447,
   "ct:36272CA1BCCABBD361373E686DCF3405": 1795222200,
   "ct:D68716A11332C70D61373E686DCF3405": 1795222200,
   "ct:E199459E5A63624761373E686DCF3405": 1795222200,
@@ -107,7 +102,14 @@
   "ct:73365C642202F25261373E686DCF3405": 1797765123,
   "ct:A41D72C43EC925BE61373E686DCF3405": 1797765123,
   "ct:5918BCBFEFA0FF0461373E686DCF3405": 1797765123,
-  "ct:6038A5E6E580A2C961373E686DCF3405": 1797765123
+  "ct:6038A5E6E580A2C961373E686DCF3405": 1797765123,
+  "ct:11004298204B0DBF61373E686DCF3405": 1797783060,
+  "ct:3E5F3D5A8C600AA161373E686DCF3405": 1797783060,
+  "ct:EAC957AE4B9296F561373E686DCF3405": 1797783060,
+  "ct:91D770C34AC6513961373E686DCF3405": 1797783060,
+  "ct:8C0555E44C16437661373E686DCF3405": 1797783060,
+  "ct:B4034AB8A70D9E5C61373E686DCF3405": 1797783060,
+  "rem:2091138": 1797783060
  },
  "pendientes": {
   "67c47d23d799": {
@@ -924,6 +926,11 @@
    "titulo": "Auxiliar de Operaciones Ecommerce",
    "empresa": "Auxiliar de Operaciones Ecommerce",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-operaciones-ecommerce-bogota-en-bogota-dc-73365C642202F25261373E686DCF3405"
+  },
+  "3ccd98565d17": {
+   "titulo": "Asesor de soporte tecnico teletrabajo // áreas de sistemas, soporte o afines.",
+   "empresa": "Asesor de soporte tecnico teletrabajo // áreas de sistemas, soporte o afines.",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-de-soporte-tecnico-teletrabajo-areas-de-sistemas-soporte-o-afines-en-medellin-8C0555E44C16437661373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -933,35 +940,35 @@
   "getonboard": 1797647437
  },
  "pausado": false,
- "ultima_busqueda": 1797765123,
- "ultimo_resumen": "2026-12-19",
+ "ultima_busqueda": 1797783060,
+ "ultimo_resumen": "2026-12-20",
  "acum": {
-  "nuevas": 23,
-  "enviadas": 11,
+  "nuevas": 7,
+  "enviadas": 4,
   "casi": [
    {
-    "titulo": "Ingeniero",
-    "empresa": "Ingeniero",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-soporte-tecnico-laboratorio-clinico-cali-en-cali-37883D0630EEE84861373E686DCF3405",
+    "titulo": "Analista de Infraestructura de Ciberseguridad",
+    "empresa": "Analista de Infraestructura de Ciberseguridad",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-infraestructura-de-ciberseguridad-proteccion-de-datos-y-seguridad-de-endpoint-en-medellin-3E5F3D5A8C600AA161373E686DCF3405",
     "puntaje": 2
    },
    {
-    "titulo": "Tecnólogo de Soporte en Redes y Telecomunicaciones",
-    "empresa": "Tecnólogo de Soporte en Redes y Telecomunicaciones",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnologo-de-soporte-en-redes-y-telecomunicaciones-en-medellin-BDA3AD862F007BF261373E686DCF3405",
-    "puntaje": 2
+    "titulo": "Auxiliar Administrativo con Experiencia en Asesoría Financiera y Ventas en el Sector Bancario",
+    "empresa": "Auxiliar Administrativo con Experiencia en Asesoría Financiera y Ventas en el Sector Bancario",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativo-con-experiencia-en-asesoria-financiera-y-ventas-en-el-sector-bancario-en-bogota-dc-B4034AB8A70D9E5C61373E686DCF3405",
+    "puntaje": 0
    },
    {
-    "titulo": "Tecnólogo de Soporte en Redes y Telecomunicaciones",
-    "empresa": "Tecnólogo de Soporte en Redes y Telecomunicaciones",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnologo-de-soporte-en-redes-y-telecomunicaciones-en-medellin-2ADF10042BB6C26161373E686DCF3405",
-    "puntaje": 2
+    "titulo": "Senior React Full-stack Developer",
+    "empresa": "Lemon.io",
+    "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+    "puntaje": -7
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1797765097,
-  "computrabajo": 1797765121,
-  "remotive": 1797744868
+  "getonboard": 1797783035,
+  "computrabajo": 1797783058,
+  "remotive": 1797783058
  }
 }
