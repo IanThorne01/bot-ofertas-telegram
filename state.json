@@ -102,7 +102,12 @@
   "ct:627A5A274A729B9861373E686DCF3405": 1797726668,
   "ct:876B8ECAB979F71C61373E686DCF3405": 1797726668,
   "ct:6D8F648021AEF51161373E686DCF3405": 1797744868,
-  "ct:12058ABB01119A4461373E686DCF3405": 1797744868
+  "ct:12058ABB01119A4461373E686DCF3405": 1797744868,
+  "ct:C129630017D20FFC61373E686DCF3405": 1797765123,
+  "ct:73365C642202F25261373E686DCF3405": 1797765123,
+  "ct:A41D72C43EC925BE61373E686DCF3405": 1797765123,
+  "ct:5918BCBFEFA0FF0461373E686DCF3405": 1797765123,
+  "ct:6038A5E6E580A2C961373E686DCF3405": 1797765123
  },
  "pendientes": {
   "67c47d23d799": {
@@ -909,6 +914,16 @@
    "titulo": "Practicante Técnico en sistemas",
    "empresa": "Practicante Técnico en sistemas",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-tecnico-en-sistemas-en-bogota-dc-A47E87FABE26B6DB61373E686DCF3405"
+  },
+  "e43bbc29c1f1": {
+   "titulo": "Auxiliar de Impuestos",
+   "empresa": "Auxiliar de Impuestos",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-impuestos-en-medellin-C129630017D20FFC61373E686DCF3405"
+  },
+  "60e9e3b207c5": {
+   "titulo": "Auxiliar de Operaciones Ecommerce",
+   "empresa": "Auxiliar de Operaciones Ecommerce",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-operaciones-ecommerce-bogota-en-bogota-dc-73365C642202F25261373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -918,11 +933,11 @@
   "getonboard": 1797647437
  },
  "pausado": false,
- "ultima_busqueda": 1797744868,
+ "ultima_busqueda": 1797765123,
  "ultimo_resumen": "2026-12-19",
  "acum": {
-  "nuevas": 18,
-  "enviadas": 9,
+  "nuevas": 23,
+  "enviadas": 11,
   "casi": [
    {
     "titulo": "Ingeniero",
@@ -945,8 +960,8 @@
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1797744846,
-  "computrabajo": 1797744868,
+  "getonboard": 1797765097,
+  "computrabajo": 1797765121,
   "remotive": 1797744868
  }
 }
