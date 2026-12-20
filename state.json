@@ -109,7 +109,11 @@
   "ct:91D770C34AC6513961373E686DCF3405": 1797783060,
   "ct:8C0555E44C16437661373E686DCF3405": 1797783060,
   "ct:B4034AB8A70D9E5C61373E686DCF3405": 1797783060,
-  "rem:2091138": 1797783060
+  "rem:2091138": 1797783060,
+  "ct:C994CBD230E2807261373E686DCF3405": 1797797171,
+  "ct:018E61E41F1B59C761373E686DCF3405": 1797797171,
+  "ct:85E89C1DBD7402F561373E686DCF3405": 1797797171,
+  "ct:02AD6F48A0ECB93561373E686DCF3405": 1797797171
  },
  "pendientes": {
   "67c47d23d799": {
@@ -931,6 +935,21 @@
    "titulo": "Asesor de soporte tecnico teletrabajo // áreas de sistemas, soporte o afines.",
    "empresa": "Asesor de soporte tecnico teletrabajo // áreas de sistemas, soporte o afines.",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-de-soporte-tecnico-teletrabajo-areas-de-sistemas-soporte-o-afines-en-medellin-8C0555E44C16437661373E686DCF3405"
+  },
+  "bc34934eb22d": {
+   "titulo": "Analista Contable Junior (Enfoque Tributario)",
+   "empresa": "Analista Contable Junior (Enfoque Tributario)",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-contable-junior-enfoque-tributario-en-bogota-dc-018E61E41F1B59C761373E686DCF3405"
+  },
+  "29ed8c96b050": {
+   "titulo": "Auxiliar administrativo",
+   "empresa": "Auxiliar administrativo",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativo-vacante-inclusiva-discapacidad-en-bogota-dc-85E89C1DBD7402F561373E686DCF3405"
+  },
+  "866f09127db4": {
+   "titulo": "Auxiliar administrativo",
+   "empresa": "Auxiliar administrativo",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativo-vacante-inclusiva-discapacidad-en-medellin-02AD6F48A0ECB93561373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -940,11 +959,11 @@
   "getonboard": 1797647437
  },
  "pausado": false,
- "ultima_busqueda": 1797783060,
+ "ultima_busqueda": 1797797171,
  "ultimo_resumen": "2026-12-20",
  "acum": {
-  "nuevas": 7,
-  "enviadas": 4,
+  "nuevas": 11,
+  "enviadas": 7,
   "casi": [
    {
     "titulo": "Analista de Infraestructura de Ciberseguridad",
@@ -953,22 +972,22 @@
     "puntaje": 2
    },
    {
+    "titulo": "Convocatoria Laboral para Profesionales con Discapacidad Sector Asegurador",
+    "empresa": "Convocatoria Laboral para Profesionales con Discapacidad Sector Asegurador",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-convocatoria-laboral-para-profesionales-con-discapacidad-sector-asegurador-en-bogota-dc-C994CBD230E2807261373E686DCF3405",
+    "puntaje": 2
+   },
+   {
     "titulo": "Auxiliar Administrativo con Experiencia en Asesoría Financiera y Ventas en el Sector Bancario",
     "empresa": "Auxiliar Administrativo con Experiencia en Asesoría Financiera y Ventas en el Sector Bancario",
     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativo-con-experiencia-en-asesoria-financiera-y-ventas-en-el-sector-bancario-en-bogota-dc-B4034AB8A70D9E5C61373E686DCF3405",
     "puntaje": 0
-   },
-   {
-    "titulo": "Senior React Full-stack Developer",
-    "empresa": "Lemon.io",
-    "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-    "puntaje": -7
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1797783035,
-  "computrabajo": 1797783058,
+  "getonboard": 1797797145,
+  "computrabajo": 1797797169,
   "remotive": 1797783058
  }
 }
