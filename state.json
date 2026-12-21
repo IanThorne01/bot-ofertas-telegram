@@ -1,13 +1,5 @@
 {
  "vistas": {
-  "ct:36272CA1BCCABBD361373E686DCF3405": 1795222200,
-  "ct:D68716A11332C70D61373E686DCF3405": 1795222200,
-  "ct:E199459E5A63624761373E686DCF3405": 1795222200,
-  "ct:2D7A85BF0730123A61373E686DCF3405": 1795222200,
-  "ct:E676A13720823F1D61373E686DCF3405": 1795222200,
-  "ct:A110361A57DBC8CA61373E686DCF3405": 1795222200,
-  "ct:53954ECC2877542561373E686DCF3405": 1795222200,
-  "ct:03254FFF2270F8B061373E686DCF3405": 1795222200,
   "ct:1A84ECCB18350FC561373E686DCF3405": 1795248143,
   "ct:BE1F305D260AFD5C61373E686DCF3405": 1795277385,
   "ct:75920C9E11C7BB2161373E686DCF3405": 1795277385,
@@ -113,7 +105,9 @@
   "ct:C994CBD230E2807261373E686DCF3405": 1797797171,
   "ct:018E61E41F1B59C761373E686DCF3405": 1797797171,
   "ct:85E89C1DBD7402F561373E686DCF3405": 1797797171,
-  "ct:02AD6F48A0ECB93561373E686DCF3405": 1797797171
+  "ct:02AD6F48A0ECB93561373E686DCF3405": 1797797171,
+  "ct:9B2F9BA95E74279961373E686DCF3405": 1797820951,
+  "ct:F17F1AFBB463B7A661373E686DCF3405": 1797820951
  },
  "pendientes": {
   "67c47d23d799": {
@@ -950,6 +944,11 @@
    "titulo": "Auxiliar administrativo",
    "empresa": "Auxiliar administrativo",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativo-vacante-inclusiva-discapacidad-en-medellin-02AD6F48A0ECB93561373E686DCF3405"
+  },
+  "301d2dc88bde": {
+   "titulo": "Auxiliar de Servicios Digitales/Atención de PQRS/ Call Center / Cadena de Restaurante/Bogota",
+   "empresa": "Auxiliar de Servicios Digitales/Atención de PQRS/ Call Center / Cadena de Restaurante/Bogota",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-servicios-digitalesatencion-de-pqrs-call-center-cadena-de-restaurantebogota-call-center-atencion-de-pqrs-en-bogota-dc-9B2F9BA95E74279961373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -959,11 +958,11 @@
   "getonboard": 1797647437
  },
  "pausado": false,
- "ultima_busqueda": 1797809687,
+ "ultima_busqueda": 1797820951,
  "ultimo_resumen": "2026-12-20",
  "acum": {
-  "nuevas": 11,
-  "enviadas": 7,
+  "nuevas": 13,
+  "enviadas": 8,
   "casi": [
    {
     "titulo": "Analista de Infraestructura de Ciberseguridad",
@@ -986,8 +985,8 @@
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1797809664,
-  "computrabajo": 1797809687,
+  "getonboard": 1797820926,
+  "computrabajo": 1797820951,
   "remotive": 1797809687
  }
 }
