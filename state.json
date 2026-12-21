@@ -1,6 +1,5 @@
 {
  "vistas": {
-  "ct:1A84ECCB18350FC561373E686DCF3405": 1795248143,
   "ct:BE1F305D260AFD5C61373E686DCF3405": 1795277385,
   "ct:75920C9E11C7BB2161373E686DCF3405": 1795277385,
   "ct:719079CA60C4551461373E686DCF3405": 1795277385,
@@ -107,7 +106,10 @@
   "ct:85E89C1DBD7402F561373E686DCF3405": 1797797171,
   "ct:02AD6F48A0ECB93561373E686DCF3405": 1797797171,
   "ct:9B2F9BA95E74279961373E686DCF3405": 1797820951,
-  "ct:F17F1AFBB463B7A661373E686DCF3405": 1797820951
+  "ct:F17F1AFBB463B7A661373E686DCF3405": 1797820951,
+  "ct:D96FFE802924ED9A61373E686DCF3405": 1797846254,
+  "ct:E199459E5A63624761373E686DCF3405": 1797846254,
+  "ct:128B929FA307936861373E686DCF3405": 1797846254
  },
  "pendientes": {
   "67c47d23d799": {
@@ -949,6 +951,11 @@
    "titulo": "Auxiliar de Servicios Digitales/Atención de PQRS/ Call Center / Cadena de Restaurante/Bogota",
    "empresa": "Auxiliar de Servicios Digitales/Atención de PQRS/ Call Center / Cadena de Restaurante/Bogota",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-servicios-digitalesatencion-de-pqrs-call-center-cadena-de-restaurantebogota-call-center-atencion-de-pqrs-en-bogota-dc-9B2F9BA95E74279961373E686DCF3405"
+  },
+  "2a4be16d5feb": {
+   "titulo": "Analista de Datos y Business Intelligence (BI).",
+   "empresa": "Analista de Datos y Business Intelligence (BI).",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-y-business-intelligence-bi-hibrido-bogota-en-bogota-dc-D96FFE802924ED9A61373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -958,11 +965,11 @@
   "getonboard": 1797647437
  },
  "pausado": false,
- "ultima_busqueda": 1797820951,
+ "ultima_busqueda": 1797846254,
  "ultimo_resumen": "2026-12-20",
  "acum": {
-  "nuevas": 13,
-  "enviadas": 8,
+  "nuevas": 16,
+  "enviadas": 9,
   "casi": [
    {
     "titulo": "Analista de Infraestructura de Ciberseguridad",
@@ -977,16 +984,16 @@
     "puntaje": 2
    },
    {
-    "titulo": "Auxiliar Administrativo con Experiencia en Asesoría Financiera y Ventas en el Sector Bancario",
-    "empresa": "Auxiliar Administrativo con Experiencia en Asesoría Financiera y Ventas en el Sector Bancario",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativo-con-experiencia-en-asesoria-financiera-y-ventas-en-el-sector-bancario-en-bogota-dc-B4034AB8A70D9E5C61373E686DCF3405",
-    "puntaje": 0
+    "titulo": "Analista Record to Report",
+    "empresa": "Analista Record to Report",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-record-to-report-en-bogota-dc-E199459E5A63624761373E686DCF3405",
+    "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1797820926,
-  "computrabajo": 1797820951,
-  "remotive": 1797809687
+  "getonboard": 1797846230,
+  "computrabajo": 1797846253,
+  "remotive": 1797846253
  }
 }
