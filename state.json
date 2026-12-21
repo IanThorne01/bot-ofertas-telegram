@@ -1,9 +1,5 @@
 {
  "vistas": {
-  "ct:BE1F305D260AFD5C61373E686DCF3405": 1795277385,
-  "ct:75920C9E11C7BB2161373E686DCF3405": 1795277385,
-  "ct:719079CA60C4551461373E686DCF3405": 1795277385,
-  "ct:2A894D12D34EBC9661373E686DCF3405": 1795277385,
   "ct:F5B3B7013A816B3A61373E686DCF3405": 1795297238,
   "ct:5BE90A96B5F49F0561373E686DCF3405": 1795297238,
   "ct:1BAD5A7F1DF2275661373E686DCF3405": 1795297238,
@@ -109,7 +105,13 @@
   "ct:F17F1AFBB463B7A661373E686DCF3405": 1797820951,
   "ct:D96FFE802924ED9A61373E686DCF3405": 1797846254,
   "ct:E199459E5A63624761373E686DCF3405": 1797846254,
-  "ct:128B929FA307936861373E686DCF3405": 1797846254
+  "ct:128B929FA307936861373E686DCF3405": 1797846254,
+  "ct:680387EEAEC60AE061373E686DCF3405": 1797881447,
+  "ct:CC4596115F8338DD61373E686DCF3405": 1797881447,
+  "ct:44CACE03F9951C3D61373E686DCF3405": 1797881447,
+  "ct:EAA2AA983898F24B61373E686DCF3405": 1797881447,
+  "ct:1B72C19FE85CE0BF61373E686DCF3405": 1797881447,
+  "ct:89B47CF092F6434A61373E686DCF3405": 1797881447
  },
  "pendientes": {
   "67c47d23d799": {
@@ -956,6 +958,16 @@
    "titulo": "Analista de Datos y Business Intelligence (BI).",
    "empresa": "Analista de Datos y Business Intelligence (BI).",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-y-business-intelligence-bi-hibrido-bogota-en-bogota-dc-D96FFE802924ED9A61373E686DCF3405"
+  },
+  "9f4bcf9e720d": {
+   "titulo": "Auxiliar de Gestión de Datos y SAP",
+   "empresa": "Auxiliar de Gestión de Datos y SAP",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-gestion-de-datos-y-sap-en-bogota-dc-680387EEAEC60AE061373E686DCF3405"
+  },
+  "a5601a5241ca": {
+   "titulo": "Analista de Datos de Power BI, deseable R o Python",
+   "empresa": "Analista de Datos de Power BI, deseable R o Python",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-de-power-bi-deseable-r-o-python-en-manizales-44CACE03F9951C3D61373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -965,35 +977,35 @@
   "getonboard": 1797647437
  },
  "pausado": false,
- "ultima_busqueda": 1797846254,
- "ultimo_resumen": "2026-12-20",
+ "ultima_busqueda": 1797881447,
+ "ultimo_resumen": "2026-12-21",
  "acum": {
-  "nuevas": 16,
-  "enviadas": 9,
+  "nuevas": 6,
+  "enviadas": 3,
   "casi": [
    {
-    "titulo": "Analista de Infraestructura de Ciberseguridad",
-    "empresa": "Analista de Infraestructura de Ciberseguridad",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-infraestructura-de-ciberseguridad-proteccion-de-datos-y-seguridad-de-endpoint-en-medellin-3E5F3D5A8C600AA161373E686DCF3405",
+    "titulo": "Analista de cuentas por pagar",
+    "empresa": "Analista de cuentas por pagar",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-cuentas-por-pagar-en-bogota-dc-EAA2AA983898F24B61373E686DCF3405",
     "puntaje": 2
    },
    {
-    "titulo": "Convocatoria Laboral para Profesionales con Discapacidad Sector Asegurador",
-    "empresa": "Convocatoria Laboral para Profesionales con Discapacidad Sector Asegurador",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-convocatoria-laboral-para-profesionales-con-discapacidad-sector-asegurador-en-bogota-dc-C994CBD230E2807261373E686DCF3405",
+    "titulo": "Analista III de Riesgo Integral / Sector Financiero/Crédito, Liquidez y Mercado/Conocimiento SFC",
+    "empresa": "Analista III de Riesgo Integral / Sector Financiero/Crédito, Liquidez y Mercado/Conocimiento SFC",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-iii-de-riesgo-integral-sector-financierocredito-liquidez-y-mercadoconocimiento-sfc-urgente-en-bogota-dc-1B72C19FE85CE0BF61373E686DCF3405",
     "puntaje": 2
    },
    {
-    "titulo": "Analista Record to Report",
-    "empresa": "Analista Record to Report",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-record-to-report-en-bogota-dc-E199459E5A63624761373E686DCF3405",
+    "titulo": "Analista de Exportaciones / Modalidad Híbrida",
+    "empresa": "Analista de Exportaciones / Modalidad Híbrida",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-exportaciones-modalidad-hibrida-agencia-de-aduanas-en-cali-89B47CF092F6434A61373E686DCF3405",
     "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1797846230,
-  "computrabajo": 1797846253,
-  "remotive": 1797846253
+  "getonboard": 1797881420,
+  "computrabajo": 1797881445,
+  "remotive": 1797881445
  }
 }
