@@ -1,6 +1,5 @@
 {
  "vistas": {
-  "ct:1EABD72A0A65ADB361373E686DCF3405": 1795337531,
   "ct:A5778BBD42726D9561373E686DCF3405": 1795366549,
   "ct:8F5C80F08B411AAB61373E686DCF3405": 1795366549,
   "ct:17077FB1F194EFF361373E686DCF3405": 1795366549,
@@ -107,7 +106,18 @@
   "ct:44CACE03F9951C3D61373E686DCF3405": 1797881447,
   "ct:EAA2AA983898F24B61373E686DCF3405": 1797881447,
   "ct:1B72C19FE85CE0BF61373E686DCF3405": 1797881447,
-  "ct:89B47CF092F6434A61373E686DCF3405": 1797881447
+  "ct:89B47CF092F6434A61373E686DCF3405": 1797881447,
+  "ct:E5CE61422FB2B1D661373E686DCF3405": 1797955917,
+  "ct:1126D32783B76DCD61373E686DCF3405": 1797955917,
+  "ct:9A161FB2300B463961373E686DCF3405": 1797955917,
+  "ct:E7E46AE8BBA18B5261373E686DCF3405": 1797955917,
+  "ct:36272CA1BCCABBD361373E686DCF3405": 1797955917,
+  "ct:EE65978E4A0A276361373E686DCF3405": 1797955917,
+  "ct:7956173E52C803E061373E686DCF3405": 1797955917,
+  "ct:25C104AE9E84F47961373E686DCF3405": 1797955917,
+  "ct:CA6D27108C377B4661373E686DCF3405": 1797955917,
+  "ct:44545359B7C73CAC61373E686DCF3405": 1797955917,
+  "ct:EFBB1FC2BFD1B7D161373E686DCF3405": 1797955917
  },
  "pendientes": {
   "67c47d23d799": {
@@ -964,6 +974,26 @@
    "titulo": "Analista de Datos de Power BI, deseable R o Python",
    "empresa": "Analista de Datos de Power BI, deseable R o Python",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-de-power-bi-deseable-r-o-python-en-manizales-44CACE03F9951C3D61373E686DCF3405"
+  },
+  "c79777933001": {
+   "titulo": "Asistente de datos maestros",
+   "empresa": "Asistente de datos maestros",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-datos-maestros-en-tenjo-E5CE61422FB2B1D661373E686DCF3405"
+  },
+  "7459f5b90aae": {
+   "titulo": "Auxiliar de facturacion y cartera",
+   "empresa": "Auxiliar de facturacion y cartera",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-facturacion-y-cartera-en-bogota-dc-1126D32783B76DCD61373E686DCF3405"
+  },
+  "e4e5d29a064b": {
+   "titulo": "Analista SAC / Customer Service/ Auxiliar Administrativo/ Portugües",
+   "empresa": "Analista SAC / Customer Service/ Auxiliar Administrativo/ Portugües",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-sac-customer-service-auxiliar-administrativo-portugues-en-bogota-dc-CA6D27108C377B4661373E686DCF3405"
+  },
+  "d7e759b98961": {
+   "titulo": "Practicante en Desarrollo de Software, Ingeniería de Sistemas, Ingeniería Informática y/o afines",
+   "empresa": "Practicante en Desarrollo de Software, Ingeniería de Sistemas, Ingeniería Informática y/o afines",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-en-desarrollo-de-software-ingenieria-de-sistemas-ingenieria-informatica-yo-afines-habilitadoa-para-firmar-contrato-aprendizaje-en-medellin-EFBB1FC2BFD1B7D161373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -973,35 +1003,35 @@
   "getonboard": 1797647437
  },
  "pausado": false,
- "ultima_busqueda": 1797928314,
- "ultimo_resumen": "2026-12-21",
+ "ultima_busqueda": 1797955917,
+ "ultimo_resumen": "2026-12-22",
  "acum": {
-  "nuevas": 6,
-  "enviadas": 3,
+  "nuevas": 11,
+  "enviadas": 6,
   "casi": [
    {
-    "titulo": "Analista de cuentas por pagar",
-    "empresa": "Analista de cuentas por pagar",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-cuentas-por-pagar-en-bogota-dc-EAA2AA983898F24B61373E686DCF3405",
+    "titulo": "Analista BI",
+    "empresa": "Analista BI",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-bi-datos-reporteria-y-automatizacion-en-medellin-9A161FB2300B463961373E686DCF3405",
     "puntaje": 2
    },
    {
-    "titulo": "Analista III de Riesgo Integral / Sector Financiero/Crédito, Liquidez y Mercado/Conocimiento SFC",
-    "empresa": "Analista III de Riesgo Integral / Sector Financiero/Crédito, Liquidez y Mercado/Conocimiento SFC",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-iii-de-riesgo-integral-sector-financierocredito-liquidez-y-mercadoconocimiento-sfc-urgente-en-bogota-dc-1B72C19FE85CE0BF61373E686DCF3405",
+    "titulo": "Analista de nomina y facturacion",
+    "empresa": "Analista de nomina y facturacion",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-nomina-y-facturacion-modalidad-alternancia-en-bogota-dc-EE65978E4A0A276361373E686DCF3405",
     "puntaje": 2
    },
    {
-    "titulo": "Analista de Exportaciones / Modalidad Híbrida",
-    "empresa": "Analista de Exportaciones / Modalidad Híbrida",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-exportaciones-modalidad-hibrida-agencia-de-aduanas-en-cali-89B47CF092F6434A61373E686DCF3405",
+    "titulo": "Analista contable Bilingue",
+    "empresa": "Analista contable Bilingue",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-contable-bilingue-bilingue-en-bogota-dc-7956173E52C803E061373E686DCF3405",
     "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1797928291,
-  "computrabajo": 1797928313,
-  "remotive": 1797928314
+  "getonboard": 1797955891,
+  "computrabajo": 1797955914,
+  "remotive": 1797955914
  }
 }
