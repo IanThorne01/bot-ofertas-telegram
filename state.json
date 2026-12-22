@@ -1,9 +1,5 @@
 {
  "vistas": {
-  "ct:A5778BBD42726D9561373E686DCF3405": 1795366549,
-  "ct:8F5C80F08B411AAB61373E686DCF3405": 1795366549,
-  "ct:17077FB1F194EFF361373E686DCF3405": 1795366549,
-  "ct:289C08914A4480BF61373E686DCF3405": 1795366549,
   "ct:FFA2C7077BDBCEF261373E686DCF3405": 1795385971,
   "ct:26AF7A66B6816A7461373E686DCF3405": 1795402721,
   "ct:9E116728F7CF0D4E61373E686DCF3405": 1795402721,
@@ -117,7 +113,11 @@
   "ct:25C104AE9E84F47961373E686DCF3405": 1797955917,
   "ct:CA6D27108C377B4661373E686DCF3405": 1797955917,
   "ct:44545359B7C73CAC61373E686DCF3405": 1797955917,
-  "ct:EFBB1FC2BFD1B7D161373E686DCF3405": 1797955917
+  "ct:EFBB1FC2BFD1B7D161373E686DCF3405": 1797955917,
+  "ct:D68716A11332C70D61373E686DCF3405": 1797974964,
+  "ct:E5240554906B03A861373E686DCF3405": 1797974964,
+  "ct:4999FF2A1A67CA6361373E686DCF3405": 1797974964,
+  "ct:94A3CFC62BDC7D7F61373E686DCF3405": 1797974964
  },
  "pendientes": {
   "67c47d23d799": {
@@ -994,20 +994,25 @@
    "titulo": "Practicante en Desarrollo de Software, Ingeniería de Sistemas, Ingeniería Informática y/o afines",
    "empresa": "Practicante en Desarrollo de Software, Ingeniería de Sistemas, Ingeniería Informática y/o afines",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-en-desarrollo-de-software-ingenieria-de-sistemas-ingenieria-informatica-yo-afines-habilitadoa-para-firmar-contrato-aprendizaje-en-medellin-EFBB1FC2BFD1B7D161373E686DCF3405"
+  },
+  "b995bf280f4f": {
+   "titulo": "Analista de Inteligencia de Datos (Mercadeo)",
+   "empresa": "Analista de Inteligencia de Datos (Mercadeo)",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-inteligencia-de-datos-mercadeo-preferiblemente-empresas-distribucion-comercial-en-bogota-dc-E5240554906B03A861373E686DCF3405"
   }
  },
  "guardadas": {},
  "offset": 675255175,
  "avisos": {
   "linkedin": 1792801353,
-  "getonboard": 1797647437
+  "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1797955917,
+ "ultima_busqueda": 1797974964,
  "ultimo_resumen": "2026-12-22",
  "acum": {
-  "nuevas": 11,
-  "enviadas": 6,
+  "nuevas": 15,
+  "enviadas": 8,
   "casi": [
    {
     "titulo": "Analista BI",
@@ -1031,7 +1036,7 @@
  },
  "ultima_fuente": {
   "getonboard": 1797955891,
-  "computrabajo": 1797955914,
+  "computrabajo": 1797974963,
   "remotive": 1797955914
  }
 }
