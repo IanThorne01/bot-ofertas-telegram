@@ -1,9 +1,5 @@
 {
  "vistas": {
-  "ct:F5B3B7013A816B3A61373E686DCF3405": 1795297238,
-  "ct:5BE90A96B5F49F0561373E686DCF3405": 1795297238,
-  "ct:1BAD5A7F1DF2275661373E686DCF3405": 1795297238,
-  "ct:0DEE3BE91566AC8961373E686DCF3405": 1795311409,
   "ct:1EABD72A0A65ADB361373E686DCF3405": 1795337531,
   "ct:A5778BBD42726D9561373E686DCF3405": 1795366549,
   "ct:8F5C80F08B411AAB61373E686DCF3405": 1795366549,
@@ -977,7 +973,7 @@
   "getonboard": 1797647437
  },
  "pausado": false,
- "ultima_busqueda": 1797881447,
+ "ultima_busqueda": 1797904136,
  "ultimo_resumen": "2026-12-21",
  "acum": {
   "nuevas": 6,
@@ -1004,8 +1000,8 @@
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1797881420,
-  "computrabajo": 1797881445,
-  "remotive": 1797881445
+  "getonboard": 1797904112,
+  "computrabajo": 1797904136,
+  "remotive": 1797904136
  }
 }
