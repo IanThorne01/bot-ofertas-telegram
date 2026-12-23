@@ -1,10 +1,5 @@
 {
  "vistas": {
-  "ct:7FE18F57CA56446B61373E686DCF3405": 1795435813,
-  "ct:CA495496FFC84E1761373E686DCF3405": 1795435813,
-  "ct:6EE78ED1D270C3EA61373E686DCF3405": 1795435813,
-  "ct:D0E8776CC1F5F3C661373E686DCF3405": 1795435813,
-  "ct:D9128948969D9DC061373E686DCF3405": 1795435813,
   "gob:noc-soporte-interno-sms-smpp-api-sip-a2p-ipcom-colombia-s-a-s-remote": 1795478064,
   "ct:A0CE0E5C70CC161361373E686DCF3405": 1795478064,
   "ct:2A71CA8DBACFD5B061373E686DCF3405": 1795478064,
@@ -116,7 +111,14 @@
   "ct:4999FF2A1A67CA6361373E686DCF3405": 1797974964,
   "ct:94A3CFC62BDC7D7F61373E686DCF3405": 1797974964,
   "ct:9274485DD5AC67FF61373E686DCF3405": 1797990064,
-  "ct:938B0E56AF91A98C61373E686DCF3405": 1797990064
+  "ct:938B0E56AF91A98C61373E686DCF3405": 1797990064,
+  "ct:FE059CC506644E1061373E686DCF3405": 1798059270,
+  "ct:351E299BBE2939BD61373E686DCF3405": 1798059270,
+  "ct:76B11D4D7B273B5B61373E686DCF3405": 1798059270,
+  "ct:8AB2B60B9F88CF8A61373E686DCF3405": 1798059270,
+  "ct:2879DA683B2E34B461373E686DCF3405": 1798059270,
+  "ct:B7428FF0B7441A9661373E686DCF3405": 1798059270,
+  "ct:4C2179C7F5CE829461373E686DCF3405": 1798059270
  },
  "pendientes": {
   "67c47d23d799": {
@@ -998,6 +1000,26 @@
    "titulo": "Analista de Inteligencia de Datos (Mercadeo)",
    "empresa": "Analista de Inteligencia de Datos (Mercadeo)",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-inteligencia-de-datos-mercadeo-preferiblemente-empresas-distribucion-comercial-en-bogota-dc-E5240554906B03A861373E686DCF3405"
+  },
+  "f64ae5616ebe": {
+   "titulo": "Analista Jr Control de análisis de datos",
+   "empresa": "Analista Jr Control de análisis de datos",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-jr-control-de-analisis-de-datos-sector-financiero-proceso-de-mejora-continua-en-bogota-dc-351E299BBE2939BD61373E686DCF3405"
+  },
+  "2093f6731dae": {
+   "titulo": "Analista de Datos, Automatización e Inteligencia Artificial",
+   "empresa": "Analista de Datos, Automatización e Inteligencia Artificial",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-automatizacion-e-inteligencia-artificial-en-bogota-dc-8AB2B60B9F88CF8A61373E686DCF3405"
+  },
+  "a1da3b43eb16": {
+   "titulo": "Analista de Datos Programa Soporte a Pacientes",
+   "empresa": "Analista de Datos Programa Soporte a Pacientes",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-programa-soporte-a-pacientes-bogota-en-bogota-dc-2879DA683B2E34B461373E686DCF3405"
+  },
+  "4a3ca81ba7eb": {
+   "titulo": "Analista BI y Gobierno de Datos",
+   "empresa": "Analista BI y Gobierno de Datos",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-bi-y-gobierno-de-datos-en-bogota-dc-B7428FF0B7441A9661373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -1007,35 +1029,29 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798012375,
- "ultimo_resumen": "2026-12-22",
+ "ultima_busqueda": 1798059270,
+ "ultimo_resumen": "2026-12-23",
  "acum": {
-  "nuevas": 17,
-  "enviadas": 8,
+  "nuevas": 7,
+  "enviadas": 5,
   "casi": [
    {
-    "titulo": "Analista BI",
-    "empresa": "Analista BI",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-bi-datos-reporteria-y-automatizacion-en-medellin-9A161FB2300B463961373E686DCF3405",
+    "titulo": "Analista de Operaciones / Data",
+    "empresa": "Analista de Operaciones / Data",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-operaciones-data-data-analyst-en-bogota-dc-76B11D4D7B273B5B61373E686DCF3405",
     "puntaje": 2
    },
    {
-    "titulo": "Analista de nomina y facturacion",
-    "empresa": "Analista de nomina y facturacion",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-nomina-y-facturacion-modalidad-alternancia-en-bogota-dc-EE65978E4A0A276361373E686DCF3405",
-    "puntaje": 2
-   },
-   {
-    "titulo": "Analista contable Bilingue",
-    "empresa": "Analista contable Bilingue",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-contable-bilingue-bilingue-en-bogota-dc-7956173E52C803E061373E686DCF3405",
+    "titulo": "Analista de Gestión de Proyectos Latam",
+    "empresa": "Analista de Gestión de Proyectos Latam",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-gestion-de-proyectos-latam-en-bogota-dc-4C2179C7F5CE829461373E686DCF3405",
     "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
   "getonboard": 1798012352,
-  "computrabajo": 1798012375,
-  "remotive": 1798012375
+  "computrabajo": 1798059267,
+  "remotive": 1798059267
  }
 }
