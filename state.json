@@ -1,12 +1,5 @@
 {
  "vistas": {
-  "gob:noc-soporte-interno-sms-smpp-api-sip-a2p-ipcom-colombia-s-a-s-remote": 1795478064,
-  "ct:A0CE0E5C70CC161361373E686DCF3405": 1795478064,
-  "ct:2A71CA8DBACFD5B061373E686DCF3405": 1795478064,
-  "ct:27837D7D5D4E614D61373E686DCF3405": 1795478064,
-  "ct:F01D5E160CB3D2BB61373E686DCF3405": 1795478064,
-  "ct:B6B7D5D0AA09E21F61373E686DCF3405": 1795478064,
-  "ct:EA2E43AC0F1511FD61373E686DCF3405": 1795478064,
   "ct:C90917E2A36C577961373E686DCF3405": 1795509653,
   "ct:8D60C2547438060261373E686DCF3405": 1795509653,
   "ct:335BD4A3CB381D7D61373E686DCF3405": 1795509653,
@@ -118,7 +111,10 @@
   "ct:8AB2B60B9F88CF8A61373E686DCF3405": 1798059270,
   "ct:2879DA683B2E34B461373E686DCF3405": 1798059270,
   "ct:B7428FF0B7441A9661373E686DCF3405": 1798059270,
-  "ct:4C2179C7F5CE829461373E686DCF3405": 1798059270
+  "ct:4C2179C7F5CE829461373E686DCF3405": 1798059270,
+  "ct:9C8BB9FFE59CF01F61373E686DCF3405": 1798074728,
+  "ct:5BE90A96B5F49F0561373E686DCF3405": 1798074728,
+  "ct:4AFD5892B94ED79E61373E686DCF3405": 1798074728
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1020,6 +1016,16 @@
    "titulo": "Analista BI y Gobierno de Datos",
    "empresa": "Analista BI y Gobierno de Datos",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-bi-y-gobierno-de-datos-en-bogota-dc-B7428FF0B7441A9661373E686DCF3405"
+  },
+  "6c5d9f01828f": {
+   "titulo": "Auxiliar Administrativo(a) y Contable",
+   "empresa": "Auxiliar Administrativo(a) y Contable",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativoa-y-contable-en-bogota-dc-4AFD5892B94ED79E61373E686DCF3405"
+  },
+  "148a4c961ed7": {
+   "titulo": "Practicante Universitario Excelencia Operacional",
+   "empresa": "Practicante Universitario Excelencia Operacional",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-universitario-excelencia-operacional-bogota-en-bogota-dc-9C8BB9FFE59CF01F61373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -1029,11 +1035,11 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798059270,
+ "ultima_busqueda": 1798074728,
  "ultimo_resumen": "2026-12-23",
  "acum": {
-  "nuevas": 7,
-  "enviadas": 5,
+  "nuevas": 10,
+  "enviadas": 7,
   "casi": [
    {
     "titulo": "Analista de Operaciones / Data",
@@ -1046,12 +1052,18 @@
     "empresa": "Analista de Gestión de Proyectos Latam",
     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-gestion-de-proyectos-latam-en-bogota-dc-4C2179C7F5CE829461373E686DCF3405",
     "puntaje": 2
+   },
+   {
+    "titulo": "Analista senior de facturación",
+    "empresa": "Analista senior de facturación",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-senior-de-facturacion-en-bogota-dc-5BE90A96B5F49F0561373E686DCF3405",
+    "puntaje": -8
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798012352,
-  "computrabajo": 1798059267,
+  "getonboard": 1798074699,
+  "computrabajo": 1798074723,
   "remotive": 1798059267
  }
 }
