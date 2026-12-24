@@ -1,9 +1,5 @@
 {
  "vistas": {
-  "ct:C90917E2A36C577961373E686DCF3405": 1795509653,
-  "ct:8D60C2547438060261373E686DCF3405": 1795509653,
-  "ct:335BD4A3CB381D7D61373E686DCF3405": 1795509653,
-  "ct:F8DDA4BCFD48D39261373E686DCF3405": 1795509653,
   "ct:B4EF3F2959EA7A0A61373E686DCF3405": 1795549452,
   "ct:4AF6D33D9F3C6AC361373E686DCF3405": 1795549452,
   "ct:F46EC3970EB26AAE61373E686DCF3405": 1795549452,
@@ -114,7 +110,9 @@
   "ct:4C2179C7F5CE829461373E686DCF3405": 1798059270,
   "ct:9C8BB9FFE59CF01F61373E686DCF3405": 1798074728,
   "ct:5BE90A96B5F49F0561373E686DCF3405": 1798074728,
-  "ct:4AFD5892B94ED79E61373E686DCF3405": 1798074728
+  "ct:4AFD5892B94ED79E61373E686DCF3405": 1798074728,
+  "ct:8E5348D2E82E0EA261373E686DCF3405": 1798124518,
+  "ct:289C08914A4480BF61373E686DCF3405": 1798124518
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1035,35 +1033,23 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798097289,
- "ultimo_resumen": "2026-12-23",
+ "ultima_busqueda": 1798124518,
+ "ultimo_resumen": "2026-12-24",
  "acum": {
-  "nuevas": 10,
-  "enviadas": 7,
+  "nuevas": 2,
+  "enviadas": 1,
   "casi": [
    {
-    "titulo": "Analista de Operaciones / Data",
-    "empresa": "Analista de Operaciones / Data",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-operaciones-data-data-analyst-en-bogota-dc-76B11D4D7B273B5B61373E686DCF3405",
+    "titulo": "Analista de Cobranzas Latam",
+    "empresa": "Analista de Cobranzas Latam",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-cobranzas-latam-bogota-en-bogota-dc-8E5348D2E82E0EA261373E686DCF3405",
     "puntaje": 2
-   },
-   {
-    "titulo": "Analista de Gestión de Proyectos Latam",
-    "empresa": "Analista de Gestión de Proyectos Latam",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-gestion-de-proyectos-latam-en-bogota-dc-4C2179C7F5CE829461373E686DCF3405",
-    "puntaje": 2
-   },
-   {
-    "titulo": "Analista senior de facturación",
-    "empresa": "Analista senior de facturación",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-senior-de-facturacion-en-bogota-dc-5BE90A96B5F49F0561373E686DCF3405",
-    "puntaje": -8
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798097266,
-  "computrabajo": 1798097289,
-  "remotive": 1798097289
+  "getonboard": 1798124495,
+  "computrabajo": 1798124518,
+  "remotive": 1798124518
  }
 }
