@@ -1,9 +1,5 @@
 {
  "vistas": {
-  "ct:B4EF3F2959EA7A0A61373E686DCF3405": 1795549452,
-  "ct:4AF6D33D9F3C6AC361373E686DCF3405": 1795549452,
-  "ct:F46EC3970EB26AAE61373E686DCF3405": 1795549452,
-  "ct:61EB0964C99007F861373E686DCF3405": 1795549452,
   "ct:5D0722F09189029261373E686DCF3405": 1797583144,
   "ct:AA175D416372626A61373E686DCF3405": 1797583144,
   "ct:D3D7C512D7CE482861373E686DCF3405": 1797583144,
@@ -112,7 +108,11 @@
   "ct:5BE90A96B5F49F0561373E686DCF3405": 1798074728,
   "ct:4AFD5892B94ED79E61373E686DCF3405": 1798074728,
   "ct:8E5348D2E82E0EA261373E686DCF3405": 1798124518,
-  "ct:289C08914A4480BF61373E686DCF3405": 1798124518
+  "ct:289C08914A4480BF61373E686DCF3405": 1798124518,
+  "ct:444FDAB342BD442561373E686DCF3405": 1798144794,
+  "ct:A5ADCC1E823C3FB361373E686DCF3405": 1798144794,
+  "ct:D9AFCB0CF7F8C74061373E686DCF3405": 1798144794,
+  "ct:253C31FFE8D0A53F61373E686DCF3405": 1798144794
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1024,6 +1024,11 @@
    "titulo": "Practicante Universitario Excelencia Operacional",
    "empresa": "Practicante Universitario Excelencia Operacional",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-universitario-excelencia-operacional-bogota-en-bogota-dc-9C8BB9FFE59CF01F61373E686DCF3405"
+  },
+  "e6598c79444a": {
+   "titulo": "Drayage Data Entry Analyst",
+   "empresa": "Drayage Data Entry Analyst",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-drayage-data-entry-analyst-en-barranquilla-444FDAB342BD442561373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -1033,23 +1038,35 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798124518,
+ "ultima_busqueda": 1798144794,
  "ultimo_resumen": "2026-12-24",
  "acum": {
-  "nuevas": 2,
-  "enviadas": 1,
+  "nuevas": 6,
+  "enviadas": 2,
   "casi": [
    {
     "titulo": "Analista de Cobranzas Latam",
     "empresa": "Analista de Cobranzas Latam",
     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-cobranzas-latam-bogota-en-bogota-dc-8E5348D2E82E0EA261373E686DCF3405",
     "puntaje": 2
+   },
+   {
+    "titulo": "Analista funcional credito Cali",
+    "empresa": "Analista funcional credito Cali",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-funcional-credito-cali-en-cali-A5ADCC1E823C3FB361373E686DCF3405",
+    "puntaje": 2
+   },
+   {
+    "titulo": "Analista Soporte de Mesa de Ayuda Tecnología",
+    "empresa": "Analista Soporte de Mesa de Ayuda Tecnología",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-soporte-de-mesa-de-ayuda-tecnologia-en-bogota-dc-D9AFCB0CF7F8C74061373E686DCF3405",
+    "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798124495,
-  "computrabajo": 1798124518,
+  "getonboard": 1798144771,
+  "computrabajo": 1798144793,
   "remotive": 1798124518
  }
 }
