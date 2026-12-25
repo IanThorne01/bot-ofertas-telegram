@@ -112,7 +112,14 @@
   "ct:444FDAB342BD442561373E686DCF3405": 1798144794,
   "ct:A5ADCC1E823C3FB361373E686DCF3405": 1798144794,
   "ct:D9AFCB0CF7F8C74061373E686DCF3405": 1798144794,
-  "ct:253C31FFE8D0A53F61373E686DCF3405": 1798144794
+  "ct:253C31FFE8D0A53F61373E686DCF3405": 1798144794,
+  "ct:A37A44311A59B46161373E686DCF3405": 1798210954,
+  "ct:65ECEAC9646C9B7F61373E686DCF3405": 1798210954,
+  "ct:07F8D01F88E59A0361373E686DCF3405": 1798210954,
+  "ct:F4C48C2DD8EAF49D61373E686DCF3405": 1798210954,
+  "ct:2C0F5EB44EAC630661373E686DCF3405": 1798210954,
+  "ct:EFE6C90961E9F23961373E686DCF3405": 1798210954,
+  "ct:97FA4A5140BA966061373E686DCF3405": 1798210954
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1029,6 +1036,11 @@
    "titulo": "Drayage Data Entry Analyst",
    "empresa": "Drayage Data Entry Analyst",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-drayage-data-entry-analyst-en-barranquilla-444FDAB342BD442561373E686DCF3405"
+  },
+  "62fea73a699c": {
+   "titulo": "Auxiliar administrativo/a",
+   "empresa": "Auxiliar administrativo/a",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativoa-seguros-en-cali-97FA4A5140BA966061373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -1038,35 +1050,35 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798183615,
- "ultimo_resumen": "2026-12-24",
+ "ultima_busqueda": 1798210954,
+ "ultimo_resumen": "2026-12-25",
  "acum": {
-  "nuevas": 6,
+  "nuevas": 7,
   "enviadas": 2,
   "casi": [
    {
-    "titulo": "Analista de Cobranzas Latam",
-    "empresa": "Analista de Cobranzas Latam",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-cobranzas-latam-bogota-en-bogota-dc-8E5348D2E82E0EA261373E686DCF3405",
+    "titulo": "Analista de Farmacovigilancia Bilingüe",
+    "empresa": "Analista de Farmacovigilancia Bilingüe",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-farmacovigilancia-bilingue-en-bogota-dc-65ECEAC9646C9B7F61373E686DCF3405",
     "puntaje": 2
    },
    {
-    "titulo": "Analista funcional credito Cali",
-    "empresa": "Analista funcional credito Cali",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-funcional-credito-cali-en-cali-A5ADCC1E823C3FB361373E686DCF3405",
+    "titulo": "Analista de Soporte Logístico y KPIs – SCA C",
+    "empresa": "Analista de Soporte Logístico y KPIs – SCA C",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-soporte-logistico-y-kpis-sca-c-bogota-en-bogota-dc-07F8D01F88E59A0361373E686DCF3405",
     "puntaje": 2
    },
    {
-    "titulo": "Analista Soporte de Mesa de Ayuda Tecnología",
-    "empresa": "Analista Soporte de Mesa de Ayuda Tecnología",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-soporte-de-mesa-de-ayuda-tecnologia-en-bogota-dc-D9AFCB0CF7F8C74061373E686DCF3405",
+    "titulo": "Analista documental SGI",
+    "empresa": "Analista documental SGI",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-documental-sgi-bogota-en-bogota-dc-F4C48C2DD8EAF49D61373E686DCF3405",
     "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798183591,
-  "computrabajo": 1798183615,
-  "remotive": 1798183615
+  "getonboard": 1798210929,
+  "computrabajo": 1798210953,
+  "remotive": 1798210953
  }
 }
