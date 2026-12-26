@@ -120,7 +120,10 @@
   "ct:2C0F5EB44EAC630661373E686DCF3405": 1798210954,
   "ct:EFE6C90961E9F23961373E686DCF3405": 1798210954,
   "ct:97FA4A5140BA966061373E686DCF3405": 1798210954,
-  "ct:BF7A2B89A33DFB3C61373E686DCF3405": 1798245413
+  "ct:BF7A2B89A33DFB3C61373E686DCF3405": 1798245413,
+  "ct:28F74A431B47583961373E686DCF3405": 1798292792,
+  "ct:898A0D2B704C303961373E686DCF3405": 1798292792,
+  "ct:DE2A79034974EFC461373E686DCF3405": 1798292792
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1042,6 +1045,11 @@
    "titulo": "Auxiliar administrativo/a",
    "empresa": "Auxiliar administrativo/a",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativoa-seguros-en-cali-97FA4A5140BA966061373E686DCF3405"
+  },
+  "1945bd2453f3": {
+   "titulo": "Auxiliar administrativo (Discapacidad)",
+   "empresa": "Auxiliar administrativo (Discapacidad)",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativo-discapacidad-en-bogota-dc-DE2A79034974EFC461373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -1051,35 +1059,23 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798267358,
- "ultimo_resumen": "2026-12-25",
+ "ultima_busqueda": 1798292792,
+ "ultimo_resumen": "2026-12-26",
  "acum": {
-  "nuevas": 8,
+  "nuevas": 3,
   "enviadas": 2,
   "casi": [
    {
-    "titulo": "Analista de Farmacovigilancia Bilingüe",
-    "empresa": "Analista de Farmacovigilancia Bilingüe",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-farmacovigilancia-bilingue-en-bogota-dc-65ECEAC9646C9B7F61373E686DCF3405",
-    "puntaje": 2
-   },
-   {
-    "titulo": "Analista de Soporte Logístico y KPIs – SCA C",
-    "empresa": "Analista de Soporte Logístico y KPIs – SCA C",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-soporte-logistico-y-kpis-sca-c-bogota-en-bogota-dc-07F8D01F88E59A0361373E686DCF3405",
-    "puntaje": 2
-   },
-   {
-    "titulo": "Analista documental SGI",
-    "empresa": "Analista documental SGI",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-documental-sgi-bogota-en-bogota-dc-F4C48C2DD8EAF49D61373E686DCF3405",
+    "titulo": "Analista de Cuentas Clave, In House Retailers",
+    "empresa": "Analista de Cuentas Clave, In House Retailers",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-cuentas-clave-in-house-retailers-bilingue-bogota-en-bogota-dc-28F74A431B47583961373E686DCF3405",
     "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798267334,
-  "computrabajo": 1798267358,
-  "remotive": 1798267358
+  "getonboard": 1798292767,
+  "computrabajo": 1798292791,
+  "remotive": 1798292791
  }
 }
