@@ -119,7 +119,8 @@
   "ct:F4C48C2DD8EAF49D61373E686DCF3405": 1798210954,
   "ct:2C0F5EB44EAC630661373E686DCF3405": 1798210954,
   "ct:EFE6C90961E9F23961373E686DCF3405": 1798210954,
-  "ct:97FA4A5140BA966061373E686DCF3405": 1798210954
+  "ct:97FA4A5140BA966061373E686DCF3405": 1798210954,
+  "ct:BF7A2B89A33DFB3C61373E686DCF3405": 1798245413
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1050,10 +1051,10 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798230843,
+ "ultima_busqueda": 1798245413,
  "ultimo_resumen": "2026-12-25",
  "acum": {
-  "nuevas": 7,
+  "nuevas": 8,
   "enviadas": 2,
   "casi": [
    {
@@ -1077,8 +1078,8 @@
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798230819,
-  "computrabajo": 1798230843,
-  "remotive": 1798210953
+  "getonboard": 1798245390,
+  "computrabajo": 1798245413,
+  "remotive": 1798245413
  }
 }
