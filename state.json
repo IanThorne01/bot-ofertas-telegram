@@ -1067,7 +1067,7 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798336111,
+ "ultima_busqueda": 1798359463,
  "ultimo_resumen": "2026-12-26",
  "acum": {
   "nuevas": 6,
@@ -1094,8 +1094,8 @@
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798336088,
-  "computrabajo": 1798336111,
-  "remotive": 1798324047
+  "getonboard": 1798359440,
+  "computrabajo": 1798359463,
+  "remotive": 1798359463
  }
 }
