@@ -126,7 +126,8 @@
   "ct:DE2A79034974EFC461373E686DCF3405": 1798292792,
   "ct:B4EF3F2959EA7A0A61373E686DCF3405": 1798310377,
   "ct:114E178912D8930861373E686DCF3405": 1798310377,
-  "ct:4AF6D33D9F3C6AC361373E686DCF3405": 1798336111
+  "ct:4AF6D33D9F3C6AC361373E686DCF3405": 1798336111,
+  "ct:F01D5E160CB3D2BB61373E686DCF3405": 1798466598
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1067,16 +1068,23 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798433946,
- "ultimo_resumen": "2026-12-27",
+ "ultima_busqueda": 1798466598,
+ "ultimo_resumen": "2026-12-28",
  "acum": {
-  "nuevas": 0,
+  "nuevas": 1,
   "enviadas": 0,
-  "casi": []
+  "casi": [
+   {
+    "titulo": "Asesor de Soporte Técnico BackOffice",
+    "empresa": "Asesor de Soporte Técnico BackOffice",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-de-soporte-tecnico-backoffice-trabaja-desde-casa-en-medellin-en-medellin-F01D5E160CB3D2BB61373E686DCF3405",
+    "puntaje": 2
+   }
+  ]
  },
  "ultima_fuente": {
-  "getonboard": 1798433923,
-  "computrabajo": 1798433946,
-  "remotive": 1798415664
+  "getonboard": 1798466573,
+  "computrabajo": 1798466598,
+  "remotive": 1798466598
  }
 }
