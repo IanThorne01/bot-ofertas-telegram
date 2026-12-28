@@ -127,7 +127,11 @@
   "ct:B4EF3F2959EA7A0A61373E686DCF3405": 1798310377,
   "ct:114E178912D8930861373E686DCF3405": 1798310377,
   "ct:4AF6D33D9F3C6AC361373E686DCF3405": 1798336111,
-  "ct:F01D5E160CB3D2BB61373E686DCF3405": 1798466598
+  "ct:F01D5E160CB3D2BB61373E686DCF3405": 1798466598,
+  "ct:9CDB5451D5F1E6F961373E686DCF3405": 1798501779,
+  "ct:21723C485192A3AC61373E686DCF3405": 1798501779,
+  "ct:39A986D8218349CE61373E686DCF3405": 1798501779,
+  "ct:C02C21CDDAFD33C661373E686DCF3405": 1798501779
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1059,6 +1063,21 @@
    "titulo": "Auxiliar contable",
    "empresa": "Auxiliar contable",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-contable-zona-norte-en-bogota-dc-114E178912D8930861373E686DCF3405"
+  },
+  "a6567f3e807b": {
+   "titulo": "Analista de Datos Junior",
+   "empresa": "Analista de Datos Junior",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-junior-en-itagui-9CDB5451D5F1E6F961373E686DCF3405"
+  },
+  "227bc733830f": {
+   "titulo": "Auxiliar Contable y Administrativo(a)",
+   "empresa": "Auxiliar Contable y Administrativo(a)",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-contable-y-administrativoa-medellin-en-medellin-C02C21CDDAFD33C661373E686DCF3405"
+  },
+  "54f5518ba77f": {
+   "titulo": "Analista de Riesgo Financiero/Credit Risk Analyst/Analista de Crédito Corporativo/ Hibrido",
+   "empresa": "Analista de Riesgo Financiero/Credit Risk Analyst/Analista de Crédito Corporativo/ Hibrido",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-riesgo-financierocredit-risk-analystanalista-de-credito-corporativo-hibrido-cubrimiento-de-licencia-en-bogota-dc-39A986D8218349CE61373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -1068,23 +1087,29 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798466598,
+ "ultima_busqueda": 1798501779,
  "ultimo_resumen": "2026-12-28",
  "acum": {
-  "nuevas": 1,
-  "enviadas": 0,
+  "nuevas": 5,
+  "enviadas": 3,
   "casi": [
    {
     "titulo": "Asesor de Soporte Técnico BackOffice",
     "empresa": "Asesor de Soporte Técnico BackOffice",
     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-de-soporte-tecnico-backoffice-trabaja-desde-casa-en-medellin-en-medellin-F01D5E160CB3D2BB61373E686DCF3405",
     "puntaje": 2
+   },
+   {
+    "titulo": "Analista de Procesos y Sistema Integrado de Gestión (SIG)",
+    "empresa": "Analista de Procesos y Sistema Integrado de Gestión (SIG)",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-procesos-y-sistema-integrado-de-gestion-sig-bogota-en-bogota-dc-21723C485192A3AC61373E686DCF3405",
+    "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798466573,
-  "computrabajo": 1798466598,
-  "remotive": 1798466598
+  "getonboard": 1798501752,
+  "computrabajo": 1798501777,
+  "remotive": 1798501777
  }
 }
