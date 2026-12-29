@@ -131,7 +131,11 @@
   "ct:9CDB5451D5F1E6F961373E686DCF3405": 1798501779,
   "ct:21723C485192A3AC61373E686DCF3405": 1798501779,
   "ct:39A986D8218349CE61373E686DCF3405": 1798501779,
-  "ct:C02C21CDDAFD33C661373E686DCF3405": 1798501779
+  "ct:C02C21CDDAFD33C661373E686DCF3405": 1798501779,
+  "ct:D6471E8BEAF6843361373E686DCF3405": 1798556461,
+  "ct:DDC9BBF9D0C088C461373E686DCF3405": 1798556461,
+  "ct:89393F56F4B849D561373E686DCF3405": 1798556461,
+  "ct:C55261928EC22BC761373E686DCF3405": 1798556461
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1078,38 +1082,48 @@
    "titulo": "Analista de Riesgo Financiero/Credit Risk Analyst/Analista de Crédito Corporativo/ Hibrido",
    "empresa": "Analista de Riesgo Financiero/Credit Risk Analyst/Analista de Crédito Corporativo/ Hibrido",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-riesgo-financierocredit-risk-analystanalista-de-credito-corporativo-hibrido-cubrimiento-de-licencia-en-bogota-dc-39A986D8218349CE61373E686DCF3405"
+  },
+  "6329eb7c11e1": {
+   "titulo": "Auxiliar administrativo/a",
+   "empresa": "Auxiliar administrativo/a",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativoa-bogota-en-bogota-dc-DDC9BBF9D0C088C461373E686DCF3405"
+  },
+  "7bdc0cdcfcdb": {
+   "titulo": "Back Office/Técnicos o Tecnólogos/Auxiliar Administrativo",
+   "empresa": "Back Office/Técnicos o Tecnólogos/Auxiliar Administrativo",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-back-officetecnicos-o-tecnologosauxiliar-administrativo-6-meses-en-call-center-en-bogota-dc-C55261928EC22BC761373E686DCF3405"
   }
  },
  "guardadas": {},
- "offset": 675255175,
+ "offset": 675255177,
  "avisos": {
   "linkedin": 1792801353,
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798524362,
- "ultimo_resumen": "2026-12-28",
+ "ultima_busqueda": 1798556461,
+ "ultimo_resumen": "2026-12-29",
  "acum": {
-  "nuevas": 5,
-  "enviadas": 3,
+  "nuevas": 4,
+  "enviadas": 2,
   "casi": [
    {
-    "titulo": "Asesor de Soporte Técnico BackOffice",
-    "empresa": "Asesor de Soporte Técnico BackOffice",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-de-soporte-tecnico-backoffice-trabaja-desde-casa-en-medellin-en-medellin-F01D5E160CB3D2BB61373E686DCF3405",
+    "titulo": "Asistente Administrativo PQRS",
+    "empresa": "Asistente Administrativo PQRS",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-administrativo-pqrs-bogota-en-bogota-dc-89393F56F4B849D561373E686DCF3405",
     "puntaje": 2
    },
    {
-    "titulo": "Analista de Procesos y Sistema Integrado de Gestión (SIG)",
-    "empresa": "Analista de Procesos y Sistema Integrado de Gestión (SIG)",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-procesos-y-sistema-integrado-de-gestion-sig-bogota-en-bogota-dc-21723C485192A3AC61373E686DCF3405",
-    "puntaje": 2
+    "titulo": "Lider Tecnico  de Soporte",
+    "empresa": "Lider Tecnico  de Soporte",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-lider-tecnico-de-soporte-en-bogota-dc-D6471E8BEAF6843361373E686DCF3405",
+    "puntaje": -2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798524338,
-  "computrabajo": 1798524362,
-  "remotive": 1798524362
+  "getonboard": 1798556437,
+  "computrabajo": 1798556460,
+  "remotive": 1798556460
  }
 }
