@@ -135,7 +135,10 @@
   "ct:D6471E8BEAF6843361373E686DCF3405": 1798556461,
   "ct:DDC9BBF9D0C088C461373E686DCF3405": 1798556461,
   "ct:89393F56F4B849D561373E686DCF3405": 1798556461,
-  "ct:C55261928EC22BC761373E686DCF3405": 1798556461
+  "ct:C55261928EC22BC761373E686DCF3405": 1798556461,
+  "ct:66D658C771F01C0161373E686DCF3405": 1798580935,
+  "ct:BF5A79D3B495B5DA61373E686DCF3405": 1798580935,
+  "ct:58D48F37384A2CEA61373E686DCF3405": 1798580935
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1092,6 +1095,11 @@
    "titulo": "Back Office/Técnicos o Tecnólogos/Auxiliar Administrativo",
    "empresa": "Back Office/Técnicos o Tecnólogos/Auxiliar Administrativo",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-back-officetecnicos-o-tecnologosauxiliar-administrativo-6-meses-en-call-center-en-bogota-dc-C55261928EC22BC761373E686DCF3405"
+  },
+  "78768c9552b8": {
+   "titulo": "Auxiliar de Impuestos",
+   "empresa": "Auxiliar de Impuestos",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-impuestos-en-santa-rosa-de-osos-BF5A79D3B495B5DA61373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -1101,11 +1109,11 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798556461,
+ "ultima_busqueda": 1798580935,
  "ultimo_resumen": "2026-12-29",
  "acum": {
-  "nuevas": 4,
-  "enviadas": 2,
+  "nuevas": 7,
+  "enviadas": 3,
   "casi": [
    {
     "titulo": "Asistente Administrativo PQRS",
@@ -1114,16 +1122,22 @@
     "puntaje": 2
    },
    {
-    "titulo": "Lider Tecnico  de Soporte",
-    "empresa": "Lider Tecnico  de Soporte",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-lider-tecnico-de-soporte-en-bogota-dc-D6471E8BEAF6843361373E686DCF3405",
-    "puntaje": -2
+    "titulo": "Analista contable con o sin discapacidad (Híbrido)",
+    "empresa": "Analista contable con o sin discapacidad (Híbrido)",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-contable-con-o-sin-discapacidad-hibrido-en-medellin-66D658C771F01C0161373E686DCF3405",
+    "puntaje": 2
+   },
+   {
+    "titulo": "Analista master control de operaciones",
+    "empresa": "Analista master control de operaciones",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-master-control-de-operaciones-en-bogota-dc-58D48F37384A2CEA61373E686DCF3405",
+    "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798556437,
-  "computrabajo": 1798556460,
-  "remotive": 1798556460
+  "getonboard": 1798580910,
+  "computrabajo": 1798580934,
+  "remotive": 1798580934
  }
 }
