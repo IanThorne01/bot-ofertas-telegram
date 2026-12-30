@@ -144,7 +144,11 @@
   "ct:EB80E014FE1667E161373E686DCF3405": 1798651235,
   "ct:7350E00DB45FBA7361373E686DCF3405": 1798651235,
   "ct:207A85178B05A1B561373E686DCF3405": 1798651235,
-  "ct:6799D033F3C1912061373E686DCF3405": 1798651235
+  "ct:6799D033F3C1912061373E686DCF3405": 1798651235,
+  "ct:30D4CDB61B8A950061373E686DCF3405": 1798671209,
+  "ct:C2C4FD77370E119961373E686DCF3405": 1798671209,
+  "ct:7C93499188F87AAC61373E686DCF3405": 1798671209,
+  "ct:3588A8BE06EC8AD361373E686DCF3405": 1798671209
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1135,10 +1139,10 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798651235,
+ "ultima_busqueda": 1798671209,
  "ultimo_resumen": "2026-12-30",
  "acum": {
-  "nuevas": 4,
+  "nuevas": 8,
   "enviadas": 2,
   "casi": [
    {
@@ -1152,12 +1156,18 @@
     "empresa": "Especialistas Técnicos de Soporte",
     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialistas tecnicos de soporte-en-bogota-dc-207A85178B05A1B561373E686DCF3405",
     "puntaje": 2
+   },
+   {
+    "titulo": "Tecnico de Desarrollo",
+    "empresa": "Tecnico de Desarrollo",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-desarrollo-en-bogota-dc-30D4CDB61B8A950061373E686DCF3405",
+    "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798651211,
-  "computrabajo": 1798651234,
+  "getonboard": 1798671184,
+  "computrabajo": 1798671209,
   "remotive": 1798651234
  }
 }
