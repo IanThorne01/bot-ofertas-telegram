@@ -138,7 +138,9 @@
   "ct:C55261928EC22BC761373E686DCF3405": 1798556461,
   "ct:66D658C771F01C0161373E686DCF3405": 1798580935,
   "ct:BF5A79D3B495B5DA61373E686DCF3405": 1798580935,
-  "ct:58D48F37384A2CEA61373E686DCF3405": 1798580935
+  "ct:58D48F37384A2CEA61373E686DCF3405": 1798580935,
+  "ct:BB6F88DFCFC2838E61373E686DCF3405": 1798597692,
+  "ct:72C692943326848A61373E686DCF3405": 1798597692
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1100,6 +1102,16 @@
    "titulo": "Auxiliar de Impuestos",
    "empresa": "Auxiliar de Impuestos",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-impuestos-en-santa-rosa-de-osos-BF5A79D3B495B5DA61373E686DCF3405"
+  },
+  "55d338f95c99": {
+   "titulo": "Auxiliar de Marketing Digital y Comercio Electrónico",
+   "empresa": "Auxiliar de Marketing Digital y Comercio Electrónico",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-marketing-digital-y-comercio-electronico-en-soacha-BB6F88DFCFC2838E61373E686DCF3405"
+  },
+  "30c643b6c9b3": {
+   "titulo": "Técnico (a) Auxiliar administrativo / Sector salud / Trabajo desde casa PMS",
+   "empresa": "Técnico (a) Auxiliar administrativo / Sector salud / Trabajo desde casa PMS",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-a-auxiliar-administrativo-sector-salud-trabajo-desde-casa-pms-en-medellin-72C692943326848A61373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -1109,11 +1121,11 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798580935,
+ "ultima_busqueda": 1798597692,
  "ultimo_resumen": "2026-12-29",
  "acum": {
-  "nuevas": 7,
-  "enviadas": 3,
+  "nuevas": 9,
+  "enviadas": 5,
   "casi": [
    {
     "titulo": "Asistente Administrativo PQRS",
@@ -1136,8 +1148,8 @@
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798580910,
-  "computrabajo": 1798580934,
+  "getonboard": 1798597669,
+  "computrabajo": 1798597691,
   "remotive": 1798580934
  }
 }
