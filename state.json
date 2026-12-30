@@ -140,7 +140,11 @@
   "ct:BF5A79D3B495B5DA61373E686DCF3405": 1798580935,
   "ct:58D48F37384A2CEA61373E686DCF3405": 1798580935,
   "ct:BB6F88DFCFC2838E61373E686DCF3405": 1798597692,
-  "ct:72C692943326848A61373E686DCF3405": 1798597692
+  "ct:72C692943326848A61373E686DCF3405": 1798597692,
+  "ct:EB80E014FE1667E161373E686DCF3405": 1798651235,
+  "ct:7350E00DB45FBA7361373E686DCF3405": 1798651235,
+  "ct:207A85178B05A1B561373E686DCF3405": 1798651235,
+  "ct:6799D033F3C1912061373E686DCF3405": 1798651235
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1112,6 +1116,16 @@
    "titulo": "Técnico (a) Auxiliar administrativo / Sector salud / Trabajo desde casa PMS",
    "empresa": "Técnico (a) Auxiliar administrativo / Sector salud / Trabajo desde casa PMS",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-a-auxiliar-administrativo-sector-salud-trabajo-desde-casa-pms-en-medellin-72C692943326848A61373E686DCF3405"
+  },
+  "bbe586fd0339": {
+   "titulo": "Auxiliar de soporte/Apoyo en tecnología, soporte tecnológico/ Logístico/Operativo/ Medio Tiempo",
+   "empresa": "Auxiliar de soporte/Apoyo en tecnología, soporte tecnológico/ Logístico/Operativo/ Medio Tiempo",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-soporteapoyo-en-tecnologia-soporte-tecnologico-logisticooperativo-medio-tiempo-en-manizales-7350E00DB45FBA7361373E686DCF3405"
+  },
+  "dd476d6ed25b": {
+   "titulo": "Auxiliar contable",
+   "empresa": "Auxiliar contable",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-contable-con-experiencia-en-todo-el-ciclo-contable-en-zipaquira-6799D033F3C1912061373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -1121,35 +1135,29 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798623962,
- "ultimo_resumen": "2026-12-29",
+ "ultima_busqueda": 1798651235,
+ "ultimo_resumen": "2026-12-30",
  "acum": {
-  "nuevas": 9,
-  "enviadas": 5,
+  "nuevas": 4,
+  "enviadas": 2,
   "casi": [
    {
-    "titulo": "Asistente Administrativo PQRS",
-    "empresa": "Asistente Administrativo PQRS",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-administrativo-pqrs-bogota-en-bogota-dc-89393F56F4B849D561373E686DCF3405",
+    "titulo": "Analista De Conciliaciones Financieras/Sector Bancario Bogota",
+    "empresa": "Analista De Conciliaciones Financieras/Sector Bancario Bogota",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-conciliaciones-financierassector-bancario-bogota-en-bogota-dc-EB80E014FE1667E161373E686DCF3405",
     "puntaje": 2
    },
    {
-    "titulo": "Analista contable con o sin discapacidad (Híbrido)",
-    "empresa": "Analista contable con o sin discapacidad (Híbrido)",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-contable-con-o-sin-discapacidad-hibrido-en-medellin-66D658C771F01C0161373E686DCF3405",
-    "puntaje": 2
-   },
-   {
-    "titulo": "Analista master control de operaciones",
-    "empresa": "Analista master control de operaciones",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-master-control-de-operaciones-en-bogota-dc-58D48F37384A2CEA61373E686DCF3405",
+    "titulo": "Especialistas Técnicos de Soporte",
+    "empresa": "Especialistas Técnicos de Soporte",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialistas tecnicos de soporte-en-bogota-dc-207A85178B05A1B561373E686DCF3405",
     "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798623939,
-  "computrabajo": 1798623962,
-  "remotive": 1798623962
+  "getonboard": 1798651211,
+  "computrabajo": 1798651234,
+  "remotive": 1798651234
  }
 }
