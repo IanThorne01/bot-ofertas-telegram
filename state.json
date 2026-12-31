@@ -148,7 +148,10 @@
   "ct:30D4CDB61B8A950061373E686DCF3405": 1798671209,
   "ct:C2C4FD77370E119961373E686DCF3405": 1798671209,
   "ct:7C93499188F87AAC61373E686DCF3405": 1798671209,
-  "ct:3588A8BE06EC8AD361373E686DCF3405": 1798671209
+  "ct:3588A8BE06EC8AD361373E686DCF3405": 1798671209,
+  "ct:2F1FFF67F3F7C62361373E686DCF3405": 1798716451,
+  "ct:75920C9E11C7BB2161373E686DCF3405": 1798716451,
+  "ct:F1669B3BA8254D3761373E686DCF3405": 1798716451
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1130,6 +1133,11 @@
    "titulo": "Auxiliar contable",
    "empresa": "Auxiliar contable",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-contable-con-experiencia-en-todo-el-ciclo-contable-en-zipaquira-6799D033F3C1912061373E686DCF3405"
+  },
+  "04076efaaf94": {
+   "titulo": "¡Buscamos nuestro próximo Auxiliar de Gestión Documental!",
+   "empresa": "¡Buscamos nuestro próximo Auxiliar de Gestión Documental!",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-buscamos-nuestro-proximo-auxiliar-de-gestion-documental-en-medellin-2F1FFF67F3F7C62361373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -1139,11 +1147,11 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798687619,
+ "ultima_busqueda": 1798716451,
  "ultimo_resumen": "2026-12-30",
  "acum": {
-  "nuevas": 8,
-  "enviadas": 2,
+  "nuevas": 11,
+  "enviadas": 4,
   "casi": [
    {
     "titulo": "Analista De Conciliaciones Financieras/Sector Bancario Bogota",
@@ -1166,8 +1174,8 @@
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798687596,
-  "computrabajo": 1798687618,
-  "remotive": 1798687619
+  "getonboard": 1798716425,
+  "computrabajo": 1798716450,
+  "remotive": 1798716450
  }
 }
