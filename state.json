@@ -151,7 +151,11 @@
   "ct:3588A8BE06EC8AD361373E686DCF3405": 1798671209,
   "ct:2F1FFF67F3F7C62361373E686DCF3405": 1798716451,
   "ct:75920C9E11C7BB2161373E686DCF3405": 1798716451,
-  "ct:F1669B3BA8254D3761373E686DCF3405": 1798716451
+  "ct:F1669B3BA8254D3761373E686DCF3405": 1798716451,
+  "ct:8716BAFFF51C243261373E686DCF3405": 1798743427,
+  "ct:CF9B2CB930405DE661373E686DCF3405": 1798743427,
+  "ct:3A5545A1B8D78B9561373E686DCF3405": 1798743427,
+  "ct:2E72E69E0D45DBF861373E686DCF3405": 1798743427
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1138,6 +1142,21 @@
    "titulo": "¡Buscamos nuestro próximo Auxiliar de Gestión Documental!",
    "empresa": "¡Buscamos nuestro próximo Auxiliar de Gestión Documental!",
    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-buscamos-nuestro-proximo-auxiliar-de-gestion-documental-en-medellin-2F1FFF67F3F7C62361373E686DCF3405"
+  },
+  "0d66ebce559a": {
+   "titulo": "Analista de planeación de la demanda / Analista Junior de Cadena de Suministro",
+   "empresa": "Analista de planeación de la demanda / Analista Junior de Cadena de Suministro",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-planeacion-de-la-demanda-analista-junior-de-cadena-de-suministro-en-bogota-dc-CF9B2CB930405DE661373E686DCF3405"
+  },
+  "4383846f876a": {
+   "titulo": "Back Office/Técnicos o Tecnólogos/Auxiliar Administrativo",
+   "empresa": "Back Office/Técnicos o Tecnólogos/Auxiliar Administrativo",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-back-officetecnicos-o-tecnologosauxiliar-administrativo-6-meses-en-call-center-en-bogota-dc-3A5545A1B8D78B9561373E686DCF3405"
+  },
+  "51550afb64c6": {
+   "titulo": "Auxiliar Administrativo (Tesorería)",
+   "empresa": "Auxiliar Administrativo (Tesorería)",
+   "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativo-tesoreria-en-bogota-dc-2E72E69E0D45DBF861373E686DCF3405"
   }
  },
  "guardadas": {},
@@ -1147,35 +1166,23 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798716451,
- "ultimo_resumen": "2026-12-30",
+ "ultima_busqueda": 1798743427,
+ "ultimo_resumen": "2026-12-31",
  "acum": {
-  "nuevas": 11,
-  "enviadas": 4,
+  "nuevas": 4,
+  "enviadas": 3,
   "casi": [
    {
-    "titulo": "Analista De Conciliaciones Financieras/Sector Bancario Bogota",
-    "empresa": "Analista De Conciliaciones Financieras/Sector Bancario Bogota",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-conciliaciones-financierassector-bancario-bogota-en-bogota-dc-EB80E014FE1667E161373E686DCF3405",
-    "puntaje": 2
-   },
-   {
-    "titulo": "Especialistas Técnicos de Soporte",
-    "empresa": "Especialistas Técnicos de Soporte",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialistas tecnicos de soporte-en-bogota-dc-207A85178B05A1B561373E686DCF3405",
-    "puntaje": 2
-   },
-   {
-    "titulo": "Tecnico de Desarrollo",
-    "empresa": "Tecnico de Desarrollo",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-desarrollo-en-bogota-dc-30D4CDB61B8A950061373E686DCF3405",
+    "titulo": "Analista Warehouse / Analista de Inventarios / Almacén / Operaciones logísticas",
+    "empresa": "Analista Warehouse / Analista de Inventarios / Almacén / Operaciones logísticas",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-warehouse-analista-de-inventarios-almacen-operaciones-logisticas-en-bogota-dc-8716BAFFF51C243261373E686DCF3405",
     "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798716425,
-  "computrabajo": 1798716450,
-  "remotive": 1798716450
+  "getonboard": 1798743402,
+  "computrabajo": 1798743426,
+  "remotive": 1798743426
  }
 }
