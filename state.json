@@ -157,7 +157,8 @@
   "ct:3A5545A1B8D78B9561373E686DCF3405": 1798743427,
   "ct:2E72E69E0D45DBF861373E686DCF3405": 1798743427,
   "ct:146A3BAC3E09492C61373E686DCF3405": 1798762010,
-  "ct:C012C9BBCDAA2B0C61373E686DCF3405": 1798817908
+  "ct:C012C9BBCDAA2B0C61373E686DCF3405": 1798817908,
+  "ct:CC64592C3418FE2961373E686DCF3405": 1798840233
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1168,10 +1169,10 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798817908,
+ "ultima_busqueda": 1798840233,
  "ultimo_resumen": "2027-01-01",
  "acum": {
-  "nuevas": 1,
+  "nuevas": 2,
   "enviadas": 0,
   "casi": [
    {
@@ -1179,12 +1180,18 @@
     "empresa": "Asistente Administrativo(a) Programa Soporte a Pacientes",
     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-administrativoa-programa-soporte-a-pacientes-bogota-en-bogota-dc-C012C9BBCDAA2B0C61373E686DCF3405",
     "puntaje": 2
+   },
+   {
+    "titulo": "Analista Comercial",
+    "empresa": "Analista Comercial",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-comercial-retail-en-medellin-CC64592C3418FE2961373E686DCF3405",
+    "puntaje": -4
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798817886,
-  "computrabajo": 1798817908,
-  "remotive": 1798817908
+  "getonboard": 1798840210,
+  "computrabajo": 1798840233,
+  "remotive": 1798840233
  }
 }
