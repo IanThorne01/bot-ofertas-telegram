@@ -156,7 +156,8 @@
   "ct:CF9B2CB930405DE661373E686DCF3405": 1798743427,
   "ct:3A5545A1B8D78B9561373E686DCF3405": 1798743427,
   "ct:2E72E69E0D45DBF861373E686DCF3405": 1798743427,
-  "ct:146A3BAC3E09492C61373E686DCF3405": 1798762010
+  "ct:146A3BAC3E09492C61373E686DCF3405": 1798762010,
+  "ct:C012C9BBCDAA2B0C61373E686DCF3405": 1798817908
  },
  "pendientes": {
   "67c47d23d799": {
@@ -1167,29 +1168,23 @@
   "getonboard": 1797974940
  },
  "pausado": false,
- "ultima_busqueda": 1798786502,
- "ultimo_resumen": "2026-12-31",
+ "ultima_busqueda": 1798817908,
+ "ultimo_resumen": "2027-01-01",
  "acum": {
-  "nuevas": 5,
-  "enviadas": 3,
+  "nuevas": 1,
+  "enviadas": 0,
   "casi": [
    {
-    "titulo": "Analista Warehouse / Analista de Inventarios / Almacén / Operaciones logísticas",
-    "empresa": "Analista Warehouse / Analista de Inventarios / Almacén / Operaciones logísticas",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-warehouse-analista-de-inventarios-almacen-operaciones-logisticas-en-bogota-dc-8716BAFFF51C243261373E686DCF3405",
-    "puntaje": 2
-   },
-   {
-    "titulo": "Analista de Calidad en Condición de Discapacidad",
-    "empresa": "Analista de Calidad en Condición de Discapacidad",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-calidad-en-condicion-de-discapacidad-en-bogota-dc-146A3BAC3E09492C61373E686DCF3405",
+    "titulo": "Asistente Administrativo(a) Programa Soporte a Pacientes",
+    "empresa": "Asistente Administrativo(a) Programa Soporte a Pacientes",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-administrativoa-programa-soporte-a-pacientes-bogota-en-bogota-dc-C012C9BBCDAA2B0C61373E686DCF3405",
     "puntaje": 2
    }
   ]
  },
  "ultima_fuente": {
-  "getonboard": 1798786479,
-  "computrabajo": 1798786502,
-  "remotive": 1798786502
+  "getonboard": 1798817886,
+  "computrabajo": 1798817908,
+  "remotive": 1798817908
  }
 }
